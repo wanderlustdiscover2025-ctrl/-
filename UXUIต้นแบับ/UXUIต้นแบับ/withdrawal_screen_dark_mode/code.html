@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+
+<html class="light" lang="th"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Withdrawal Screen - TH-LOTTO Premium</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">tailwind.config = {darkMode: "class", theme: {extend: {colors: {primary: "#79dd5f", "background-light": "#fdfdfd", "surface-light": "#ffffff", success: "#10b981", "info-blue": "#0ea5e9", "border-light": "#e2e8f0", "on-background": "#dee5d6", "on-tertiary": "#003a00", "secondary-container": "#28501e", secondary: "#a5d393", "tertiary-container": "#008003", "secondary-fixed": "#c0f0ad", "primary-fixed-dim": "#79dd5f", "surface-container-highest": "#30372d", "primary-fixed": "#94fa78", "on-error-container": "#ffdad6", "on-primary": "#053900", "error-container": "#93000a", "secondary-fixed-dim": "#a5d393", tertiary: "#32e52a", error: "#ffb4ab", "on-primary-fixed-variant": "#0a5300", "tertiary-fixed": "#77ff63", "inverse-on-surface": "#2c3229", "on-tertiary-fixed": "#002200", "surface-container-low": "#171d15", "surface-variant": "#30372d", "on-primary-container": "#cbffb6", "on-surface": "#dee5d6", "on-secondary-fixed": "#022100", "on-tertiary-container": "#ccffbb", "on-secondary": "#113809", "on-error": "#690005", background: "#0f150d", "tertiary-fixed-dim": "#32e52a", "inverse-surface": "#dee5d6", surface: "#0f150d", "surface-dim": "#0f150d", "on-primary-fixed": "#022100", outline: "#899481", "surface-bright": "#353b31", "inverse-primary": "#106e00", "primary-container": "#167f02", "on-secondary-container": "#94c183", "surface-container-high": "#262c22", "on-surface-variant": "#bfcab6", "surface-tint": "#79dd5f", "outline-variant": "#3f4a3a", "on-secondary-fixed-variant": "#28501e", "surface-container": "#1b2118", "on-tertiary-fixed-variant": "#005301", "surface-container-lowest": "#0a1008"}, fontFamily: {sans: ["Prompt", "Manrope", "sans-serif"], display: "Manrope", headline: ["Manrope"], body: ["Manrope"], label: ["Manrope"]}, borderRadius: {DEFAULT: "0.5rem", lg: "1rem", xl: "1.5rem", full: "9999px"}}}};</script>
+<style>
+        body {
+            font-family: 'Prompt', sans-serif;
+            background-color: #fdfdfd;
+        }
+        .primary-glow {
+            box-shadow: 0 4px 20px rgba(242, 74, 13, 0.2);
+        }
+        .card-shadow {
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+        }
+        input::-webkit-outer-spin-button,
+        input::-webkit-inner-spin-button {
+            -webkit-appearance: none;
+            margin: 0;
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background-light text-slate-800 min-h-screen flex justify-center">
+<!-- Mobile Container (iPhone Pro Max aspect ratio simulation) -->
+<div class="relative w-full max-w-[430px] h-screen bg-white overflow-hidden flex flex-col shadow-2xl">
+<!-- Header -->
+<header class="flex items-center justify-between px-6 pt-12 pb-6 bg-white/90 backdrop-blur-md sticky top-0 z-10 border-b border-slate-100">
+<button class="w-10 h-10 flex items-center justify-center rounded-full bg-slate-100 hover:bg-slate-200 transition-colors">
+<span class="material-symbols-outlined text-slate-700">arrow_back</span>
+</button>
+<h1 class="text-lg font-bold tracking-tight text-slate-900">ถอนเงิน</h1>
+<div class="w-10"></div>
+</header>
+<!-- Main Content -->
+<main class="flex-1 overflow-y-auto px-6 pb-32">
+<!-- Balance Section -->
+<section class="text-center py-10">
+<p class="text-slate-500 text-sm font-medium mb-1">ยอดเงินที่ถอนได้</p>
+<h2 class="text-5xl font-bold text-slate-900 tracking-tight">
+                    ฿1,500.00
+                </h2>
+<div class="mt-4 inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-emerald-50 border border-emerald-100">
+<span class="material-symbols-outlined text-emerald-600 text-[18px]">bolt</span>
+<span class="text-emerald-700 text-xs font-semibold">รับเงินไวภายใน 1 ชม.</span>
+</div>
+</section>
+<!-- Bank Selection Card -->
+<section class="mb-8">
+<label class="block text-slate-500 text-xs font-bold uppercase tracking-wider mb-3 ml-1">บัญชีรับเงิน</label>
+<div class="bg-white border border-slate-200 rounded-2xl p-5 flex items-center gap-4 group cursor-pointer hover:border-primary/30 transition-all card-shadow">
+<div class="w-14 h-14 rounded-xl bg-green-600 flex items-center justify-center overflow-hidden shadow-sm">
+<img alt="Bank Logo" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBhSIMFbkur0jEew9ODfE3NgkRx3uesrNZiehKWzmifROABdArS4Hl_BIdBLKgZ4HRw8EFMrFAw0alFRUCkDAB6mwI7GP3JyAnUH5pzBjPDpwsdhxhA63VRWaLcOq2XFoDJc8HAO4-1w4R1FNIvFMDAamkB0URoYLzLMYforYrwWCnTlS6sTduNSr03ce5ZxWKD45SswBE5D8r3mJur4ae5k0qLcdWkF_ksFsGHxYNJv_9z4GGriI--UV6_wksbSdRqKzDwlXBAuA"/>
+</div>
+<div class="flex-1">
+<p class="text-slate-900 font-bold text-base">ธนาคารกสิกรไทย</p>
+<p class="text-slate-500 text-sm font-mono">XXXX-X567-8</p>
+<p class="text-slate-400 text-xs mt-0.5">สมชาย ใจดี</p>
+</div>
+<span class="material-symbols-outlined text-slate-300 group-hover:text-primary transition-colors">chevron_right</span>
+</div>
+</section>
+<!-- Amount Entry Area -->
+<section class="mb-8">
+<label class="block text-slate-500 text-xs font-bold uppercase tracking-wider mb-3 ml-1">ระบุจำนวนเงิน</label>
+<div class="relative group">
+<div class="absolute inset-y-0 left-6 flex items-center pointer-events-none">
+<span class="text-3xl font-bold text-slate-900">฿</span>
+</div>
+<input class="w-full bg-slate-50 border-2 border-slate-100 rounded-2xl py-6 pl-14 pr-6 text-3xl font-bold text-slate-900 placeholder-slate-300 focus:outline-none focus:border-primary/30 focus:bg-white transition-all" placeholder="0.00" type="number"/>
+</div>
+<!-- Quick Actions -->
+<div class="grid grid-cols-4 gap-3 mt-4">
+<button class="py-3 rounded-full bg-white border border-slate-200 text-slate-600 text-sm font-semibold hover:border-primary hover:text-primary transition-all">100</button>
+<button class="py-3 rounded-full bg-white border border-slate-200 text-slate-600 text-sm font-semibold hover:border-primary hover:text-primary transition-all">500</button>
+<button class="py-3 rounded-full bg-white border border-slate-200 text-slate-600 text-sm font-semibold hover:border-primary hover:text-primary transition-all">1,000</button>
+<button class="py-3 rounded-full bg-slate-900 border border-slate-900 text-sm font-bold text-white hover:bg-primary hover:border-primary transition-all">ทั้งหมด</button>
+</div>
+<div class="mt-4 flex items-center gap-2 px-1">
+<span class="material-symbols-outlined text-slate-400 text-sm">info</span>
+<p class="text-slate-400 text-xs font-medium">ถอนขั้นต่ำ 300 บาท</p>
+</div>
+</section>
+<!-- Important Note -->
+<div class="p-4 rounded-xl bg-amber-50 border border-amber-100 flex gap-3">
+<span class="material-symbols-outlined text-amber-600 shrink-0 text-[20px]">warning</span>
+<p class="text-[13px] text-amber-800 leading-relaxed">
+                    กรุณาตรวจสอบชื่อบัญชีธนาคารให้ตรงกับชื่อผู้ใช้งาน หากข้อมูลไม่ตรงกัน ระบบจะไม่สามารถดำเนินการถอนเงินได้
+                </p>
+</div>
+</main>
+<!-- Fixed Bottom Action Bar -->
+<footer class="absolute bottom-0 left-0 right-0 p-6 pb-10 bg-gradient-to-t from-white via-white to-transparent">
+<button class="w-full bg-primary py-5 rounded-full text-white font-bold text-lg primary-glow hover:brightness-110 active:scale-[0.98] transition-all flex items-center justify-center gap-2">
+                ยืนยันการถอนเงิน
+                <span class="material-symbols-outlined">arrow_forward</span>
+</button>
+</footer>
+</div>
+</body></html>

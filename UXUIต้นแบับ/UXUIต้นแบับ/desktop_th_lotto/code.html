@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+
+<html class="light" lang="th"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>TH LOTTO - เข้าสู่ระบบ</title>
+<!-- Fonts: Prompt for Thai language support -->
+<link href="https://fonts.googleapis.com/css2?family=Prompt:wght@300;400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<!-- Material Symbols Outlined -->
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "surface-container-low": "#f8fafc",
+                        "on-tertiary-fixed-variant": "#8d0052",
+                        "on-tertiary": "#ffffff",
+                        "on-error-container": "#93000a",
+                        "on-primary-fixed-variant": "#025300",
+                        "surface-container-highest": "#f1f5f9",
+                        "error": "#ba1a1a",
+                        "on-primary": "#ffffff",
+                        "surface-dim": "#e2e8f0",
+                        "tertiary-container": "#cd3a83",
+                        "secondary-container": "#b7efa4",
+                        "surface-variant": "#f1f5f9",
+                        "secondary-fixed-dim": "#9ed58c",
+                        "on-primary-container": "#ffffff",
+                        "surface-container": "#f8fafc",
+                        "primary-fixed": "#89fc71",
+                        "inverse-surface": "#1e293b",
+                        "outline": "#94a3b8",
+                        "on-primary-fixed": "#002200",
+                        "primary-container": "#058800",
+                        "outline-variant": "#e2e8f0",
+                        "on-tertiary-container": "#fffbff",
+                        "surface": "#ffffff",
+                        "on-error": "#ffffff",
+                        "surface-container-high": "#f1f5f9",
+                        "error-container": "#ffdad6",
+                        "secondary-fixed": "#b9f1a6",
+                        "on-surface-variant": "#64748b",
+                        "on-secondary-fixed": "#012200",
+                        "inverse-on-surface": "#f8fafc",
+                        "on-tertiary-fixed": "#3e0021",
+                        "inverse-primary": "#6ddf58",
+                        "tertiary-fixed": "#ffd9e4",
+                        "secondary": "#39692e",
+                        "background": "#ffffff",
+                        "tertiary": "#ac1d69",
+                        "on-secondary-container": "#3d6e32",
+                        "on-background": "#0f172a",
+                        "on-secondary-fixed-variant": "#215118",
+                        "primary": "#046c00",
+                        "tertiary-fixed-dim": "#ffb0cd",
+                        "surface-bright": "#ffffff",
+                        "surface-container-lowest": "#ffffff",
+                        "primary-fixed-dim": "#6ddf58",
+                        "on-surface": "#0f172a",
+                        "on-secondary": "#ffffff",
+                        "surface-tint": "#046e00"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.75rem",
+                        "lg": "1.5rem",
+                        "xl": "2.25rem",
+                        "full": "9999px"
+                    },
+                    "fontFamily": {
+                        "headline": ["Prompt"],
+                        "body": ["Prompt"],
+                        "label": ["Prompt"]
+                    }
+                },
+            },
+        }
+    </script>
+<style>
+        body {
+            font-family: 'Prompt', sans-serif;
+            background-color: #ffffff;
+        }
+        .headline-font {
+            font-family: 'Prompt', sans-serif;
+        }
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .login-gradient {
+            background: linear-gradient(135deg, #059669 0%, #064e3b 100%);
+        }
+    </style>
+</head>
+<body class="bg-background text-on-surface min-h-screen flex flex-col items-center">
+<main class="flex-grow flex flex-col items-center justify-center w-full max-w-7xl px-6 py-12">
+<!-- Logo Section -->
+<div class="mb-10 text-center">
+<div class="flex items-center justify-center mb-6">
+<img alt="TH LOTTO Logo" class="w-24 h-24 object-contain" src="https://lh3.googleusercontent.com/aida/ADBb0ui4BEkG0-o98wv_V1wfVTlQyfZRfpRlJBrUXuZrEe2H3idRzJmk2FmFCgQHNo7jbY9WFwakd3qCyt9EYMsNGEiZWuCrI3QFhsZM-mcf8MN77nk8cvVG2TPTnTQ7LCnfXQgR-x3Whq67WrxizoUbdiMxFRfhVVk8rZXIdBwuU4QjI0QTKUiafZ50uXfQO7sjk_T9lpi_isozGR9By6DXlTx-PKP5q_Yv7Ljjk5y7KcvlrzRqQb-sWog5zhv5pv9waqg3Ur-FJY70"/>
+</div>
+<h1 class="headline-font text-4xl font-bold tracking-tight text-on-surface">TH LOTTO</h1>
+<p class="text-on-surface-variant mt-2 font-medium">มาตรฐานใหม่แห่งการเสี่ยงโชค</p>
+</div>
+<!-- Login Container -->
+<div class="w-full max-w-md bg-white rounded-2xl p-10 border border-outline-variant shadow-none">
+<header class="mb-8">
+<h2 class="headline-font text-2xl font-semibold text-on-surface">ยินดีต้อนรับกลับมา</h2>
+<p class="text-sm text-on-surface-variant mt-1">กรุณากรอกข้อมูลเพื่อเข้าสู่ระบบบัญชีของคุณ</p>
+</header>
+<!-- Login Form -->
+<form class="space-y-6">
+<!-- Phone Number Field -->
+<div>
+<label class="block text-sm font-medium text-on-surface mb-2" for="phone">หมายเลขโทรศัพท์</label>
+<div class="relative group">
+<div class="absolute inset-y-0 left-0 pl-4 flex items-center pointer-events-none text-outline">
+<span class="material-symbols-outlined text-[20px]" data-icon="phone_android">phone_android</span>
+</div>
+<input class="w-full bg-slate-50 border border-slate-200 rounded-xl py-4 pl-12 pr-4 text-on-surface placeholder:text-outline focus:ring-2 focus:ring-emerald-500/20 focus:border-emerald-500 transition-all outline-none" id="phone" placeholder="08X-XXX-XXXX" type="tel"/>
+</div>
+</div>
+<!-- 4-Digit PIN Field -->
+<div>
+<label class="block text-sm font-medium text-on-surface mb-2" for="pin">รหัสความปลอดภัย (PIN)</label>
+<div class="relative group">
+<div class="absolute inset-y-0 left-0 pl-4 flex items-center pointer-events-none text-outline">
+<span class="material-symbols-outlined text-[20px]" data-icon="lock">lock</span>
+</div>
+<input class="w-full bg-slate-50 border border-slate-200 rounded-xl py-4 pl-12 pr-4 text-on-surface placeholder:text-outline focus:ring-2 focus:ring-emerald-500/20 focus:border-emerald-500 tracking-[0.5em] transition-all outline-none" id="pin" maxlength="4" placeholder="••••" type="password"/>
+<div class="absolute inset-y-0 right-0 pr-4 flex items-center cursor-pointer text-outline hover:text-emerald-600 transition-colors">
+<span class="material-symbols-outlined text-[20px]" data-icon="visibility_off">visibility_off</span>
+</div>
+</div>
+</div>
+<!-- Forgot Password Link -->
+<div class="flex justify-end">
+<a class="text-xs font-medium text-emerald-600 hover:text-emerald-700 transition-colors" href="#">ลืมรหัส PIN?</a>
+</div>
+<!-- Login Button -->
+<button class="w-full login-gradient text-white font-semibold py-4 rounded-xl flex items-center justify-center gap-2 transition-all active:scale-[0.98] hover:opacity-95 focus:outline-none shadow-none" type="submit">
+<span>เข้าสู่ระบบ</span>
+<span class="material-symbols-outlined text-sm" data-icon="arrow_forward">arrow_forward</span>
+</button>
+</form>
+<!-- Registration Link -->
+<div class="mt-8 text-center border-t border-outline-variant/30 pt-6">
+<p class="text-sm text-on-surface-variant">
+                ยังไม่มีบัญชีใช่ไหม? 
+                <a class="text-emerald-600 font-semibold ml-1 hover:underline decoration-2 underline-offset-4" href="#">สมัครสมาชิกตอนนี้</a>
+</p>
+</div>
+</div>
+<!-- Supportive Visual Element -->
+<div class="mt-12 grid grid-cols-1 md:grid-cols-3 gap-6 w-full max-w-4xl">
+<div class="bg-slate-50 rounded-xl p-6 flex flex-col items-center text-center">
+<span class="material-symbols-outlined text-emerald-600 mb-3" data-icon="verified_user">verified_user</span>
+<h3 class="headline-font font-semibold text-on-surface">มั่นคง ปลอดภัย</h3>
+<p class="text-xs text-on-surface-variant mt-1">เข้ารหัสข้อมูล 256-bit ทุกรายการ</p>
+</div>
+<div class="bg-slate-50 rounded-xl p-6 flex flex-col items-center text-center">
+<span class="material-symbols-outlined text-emerald-600 mb-3" data-icon="history">history</span>
+<h3 class="headline-font font-semibold text-on-surface">ผลลัพธ์รวดเร็ว</h3>
+<p class="text-xs text-on-surface-variant mt-1">ตรวจผลรางวัลได้แบบเรียลไทม์</p>
+</div>
+<div class="bg-slate-50 rounded-xl p-6 flex flex-col items-center text-center">
+<span class="material-symbols-outlined text-emerald-600 mb-3" data-icon="support_agent">support_agent</span>
+<h3 class="headline-font font-semibold text-on-surface">ช่วยเหลือ 24 ชม.</h3>
+<p class="text-xs text-on-surface-variant mt-1">ทีมงานผู้เชี่ยวชาญพร้อมดูแลคุณ</p>
+</div>
+</div>
+</main>
+<!-- Footer Links -->
+<footer class="w-full max-w-7xl px-6 py-8 border-t border-outline-variant/30 flex flex-col md:flex-row items-center justify-between gap-4">
+<div class="text-xs text-on-surface-variant font-medium">
+        © 2024 TH LOTTO. หนึ่งในเครือข่ายความภูมิใจของประเทศไทย
+    </div>
+<div class="flex items-center gap-8">
+<a class="text-xs font-medium text-on-surface-variant hover:text-emerald-600 transition-colors" href="#">นโยบายความเป็นส่วนตัว</a>
+<a class="text-xs font-medium text-on-surface-variant hover:text-emerald-600 transition-colors" href="#">ข้อกำหนดการใช้งาน</a>
+<a class="text-xs font-medium text-on-surface-variant hover:text-emerald-600 transition-colors flex items-center gap-1" href="#">
+<span class="material-symbols-outlined text-sm" data-icon="help_outline">help_outline</span>
+            ศูนย์ช่วยเหลือ
+        </a>
+</div>
+</footer>
+</body></html>

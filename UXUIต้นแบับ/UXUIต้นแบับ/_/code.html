@@ -1,0 +1,504 @@
+<!DOCTYPE html>
+
+<html class="light" lang="th"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>TH LOTTO Premium</title>
+<link href="https://fonts.googleapis.com/css2?family=Prompt:wght@300;400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script>
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        primary: "#1a7e2a",
+                        "primary-dark": "#0e5b29",
+                        "primary-light": "#e8f5e9",
+                        "background-light": "rgb(255, 255, 255)",
+                        "text-main-light": "#1e293b",
+                        "accent-red": "#ef4444",
+                        "accent-gold": "#f59e0b",
+                        "emerald-treasury": "#137c10",
+                    },
+                    fontFamily: {
+                        display: ["Prompt", "sans-serif"],
+                        body: ["Prompt", "sans-serif"],
+                    },
+                    borderRadius: {
+                        DEFAULT: "1.5rem",
+                        'xl': "2rem",
+                        '2xl': "3rem",
+                    },
+                },
+            },
+        };
+    </script>
+<style type="text/tailwindcss">
+        body {
+            font-family: 'Prompt', sans-serif;
+            -webkit-tap-highlight-color: transparent;
+            min-height: max(884px, 100dvh);
+            background-color: rgb(255, 255, 255);
+        }
+        .no-scrollbar::-webkit-scrollbar {
+            display: none;
+        }
+        .no-scrollbar {
+            -ms-overflow-style: none;
+            scrollbar-width: none;
+        }
+        .gradient-card-primary {
+            background: linear-gradient(135deg, rgb(22, 68, 30) 0%, rgb(13, 121, 4) 100%);
+        }
+        .primary-btn-gradient {
+            background: linear-gradient(to bottom, rgb(22, 68, 30), rgb(13, 121, 4));
+        }
+        .premium-overlay {
+            background: linear-gradient(to right, rgba(0, 0, 0, 0.6) 0%, rgba(0, 0, 0, 0.1) 100%);
+        }
+        .smooth-scroll {
+            scroll-behavior: smooth;
+        }
+        @keyframes marquee {
+            0% { transform: translateX(0); }
+            100% { transform: translateX(-50%); }
+        }
+        .animate-marquee {
+            animation: marquee 20s linear infinite;
+        }
+        @keyframes marquee-payout {
+            0% { transform: translateX(0); }
+            100% { transform: translateX(-50%); }
+        }
+        .animate-marquee-payout {
+            animation: marquee-payout 15s linear infinite;
+        }
+        .nav-active-bg {
+            background: rgba(26, 126, 42, 0.1);
+            border-radius: 50%;
+        }
+        .capsule-view-all {
+            @apply bg-accent-red text-white px-4 py-1 rounded-full text-xs font-medium flex items-center gap-1;
+        }
+        .lottery-circle-bg {
+            background: radial-gradient(circle, #ffffff 0%, #f8fafc 100%);
+        }
+    </style>
+</head>
+<body class="bg-background-light text-text-main-light pb-24 transition-colors duration-200">
+<!-- Top Marquee Announcement -->
+<div class="bg-primary text-white text-[11px] py-2 overflow-hidden sticky top-0 z-[60]">
+<div class="flex animate-marquee whitespace-nowrap">
+<span class="mx-4 font-medium flex items-center gap-2">
+            ประกาศ: ระบบฝาก-ถอน อัตโนมัติ รวดเร็ว ทันใจ มั่นคง ปลอดภัย 100% บริการตลอด 24 ชั่วโมง
+        </span>
+<span class="mx-4 font-medium flex items-center gap-2">
+            ประกาศ: ระบบฝาก-ถอน อัตโนมัติ รวดเร็ว ทันใจ มั่นคง ปลอดภัย 100% บริการตลอด 24 ชั่วโมง
+        </span>
+</div>
+</div>
+<!-- Header -->
+<header class="sticky top-[34px] z-50 bg-white/95 backdrop-blur-md border-b border-gray-50 px-4 py-3 flex items-center justify-between">
+<div class="flex items-center gap-3">
+<img alt="TH LOTTO" class="w-10 h-10 object-contain" src="https://lh3.googleusercontent.com/aida/ADBb0ugEuF0yZYDIuP2IxcB73hvCJ3cGYsYKqG7u62YBmKlm1J8jLS0ZM4B_WRTHk50p1CD5RZNeieJpib5low97oRcWDf3OVg24UI0GJeoQnIQgAbrhdze2PtU_8J2QY_ijiHirVH470MHPj1nmh9ip8UgAoizlVElm3b6CgfuGXiz__WHJ50Isr4rAmsn4DunYzNT4yfl7PsHvwsTiueDqOzggsVrCZra0S9zhSvgP74XVzz6S1wKpaMaapxPnz4AUWrbTtKVWmjQp"/>
+<div>
+<div class="flex items-center gap-1">
+<h1 class="font-bold text-[16px] leading-tight">TH LOTTO</h1>
+<span class="material-icons text-primary text-[14px]">verified</span>
+</div>
+<p class="text-primary text-[12px] font-medium leading-tight">Premium</p>
+</div>
+</div>
+<div class="flex items-center gap-3">
+<div class="flex flex-col items-end mr-1">
+<span class="text-[9px] text-gray-400 uppercase font-bold">ยอดคงเหลือ</span>
+<div class="flex items-center gap-1">
+<span class="text-accent-gold material-icons text-sm">monetization_on</span>
+<span class="font-bold text-[15px]">฿1,250.00</span>
+</div>
+</div>
+<button class="relative p-1">
+<span class="material-icons text-gray-500">notifications</span>
+<span class="absolute top-1 right-1 w-2 h-2 bg-accent-red rounded-full border border-white"></span>
+</button>
+<div class="w-9 h-9 rounded-full border border-gray-100 overflow-hidden bg-gray-50 flex items-center justify-center">
+<img alt="User" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuC_Y1N0ZBzIacP4s4Ylve-tE4XO5tvCJYHOQ47wAzOlLtO6OlB4J6e0q_7JuIMRvzVHLCUcV32Vd0F8oDo5V8OV_CjwsrC8MAmGEDXg5Dte_KtSLUQZ1W5KCe9c7RRCmrtQzo16ikK4ssCDoGGCkGoyDDMRisA8iA7ZhtX0tfs8jqnb6uYUi-WIYAC02PAsubKH02CI8aQnkL0o89ucMhYcshYuQS5O5-n2JewTHaR9YwBTIaiBNdO4-KNjdQ3sPlNUxT5_mvNTRA"/>
+</div>
+</div>
+</header>
+<main class="px-4 py-4 space-y-8">
+<!-- Hero Slider -->
+<section>
+<div class="rounded-[2.5rem] h-48 relative overflow-hidden smooth-scroll flex no-scrollbar snap-x snap-mandatory overflow-x-auto" id="hero-slider">
+<div class="min-w-full h-full relative snap-center flex-shrink-0">
+<img alt="Slider 1" class="absolute inset-0 w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCZH_m9ENZGN80NP3wd1NIVL-KiliSbBU7-mLDJ2AjbAmjTAsP_KhcF7bSZa_yGVXbhl9Znpr0FAdBqGDnlwcI9gP-z6i5F9tM1gp1_njxIJ2HHaAwIjF_YizgXU4S7UiiSlHg0cAQxa9A5F1jGnnSVnLJAg-X6jEPs6icfIlQmrUWcqV02GOnWaP5Ua4OJgHPhCXf4ZGa27CcKP6zGcYgUJD8nSkJrgkM3ktkhSqPLzaJxHYoPBTbaFKFy9sFJrXvzopUcvsLSDQ"/>
+<div class="absolute inset-0 premium-overlay"></div>
+<div class="relative z-10 p-6 h-full flex flex-col justify-end text-white">
+<h2 class="text-2xl font-bold mb-1 leading-tight">เพิ่มโชคเป็นสองเท่า</h2>
+<p class="text-sm text-white/90 font-light mb-3">ฝากเงินวันนี้ รับเครดิตเพิ่มทันที 10%</p>
+<button class="bg-white text-primary w-fit px-6 py-2 rounded-full text-xs font-bold active:scale-95 transition-transform">รับสิทธิ์เลย</button>
+</div>
+</div>
+<div class="min-w-full h-full relative snap-center flex-shrink-0">
+<img alt="Slider 2" class="absolute inset-0 w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuB8sRUTX5blhRhXdM3K-EJl9-nyIHzOM8KnD931ewJE3TZ5sISdORqFnb2ZKnmKEmOMqQfo_PpAtFTwvNHDWb_Ut-ZF02gj5PZ8H11_H_poW0x70znwyhyCPztyMyPjfb3r8ZxEu7mN6K801aHN4DDXmm0xPfJiGp97701XAXaF23DawxuacLRRdcMWQ0idLgw6YK4mL2n-_yIejeKQydUjyww8ncFdP133iZ5RX1p5ic0TNi1waxZ21triA8BDsDDy5ESeKzXrsA"/>
+<div class="absolute inset-0 premium-overlay"></div>
+<div class="relative z-10 p-6 h-full flex flex-col justify-end text-white">
+<h2 class="text-2xl font-bold mb-1 leading-tight">แนะนำเพื่อนรับโบนัส</h2>
+<p class="text-sm text-white/90 font-light mb-3">รับส่วนแบ่ง 0.6% จากยอดเดิมพัน</p>
+<button class="bg-white text-primary w-fit px-6 py-2 rounded-full text-xs font-bold active:scale-95 transition-transform">แนะนำตอนนี้</button>
+</div>
+</div>
+</div>
+</section>
+<!-- Thai Government Lotto Card -->
+<section>
+<div class="gradient-card-primary rounded-[2.5rem] p-6 text-white">
+<div class="flex items-center justify-between mb-6">
+<div class="flex items-center gap-3">
+<div class="w-12 h-12 rounded-full bg-white flex items-center justify-center p-1.5">
+<img alt="Seal" class="w-full h-full object-contain" src="https://play-lh.googleusercontent.com/4pg4yiOE00PNQGeovUPxL_svNuhBej5poDY9Ts6V9Qd_BSaWwcDLv8kFbsGAq_9isuI=w240-h480-rw"/>
+</div>
+<div>
+<h3 class="text-xl font-bold">รัฐบาลไทย</h3>
+<p class="text-white/80 text-xs">งวดประจำวันที่ 1 มีนาคม 2567</p>
+</div>
+</div>
+<span class="bg-white/20 text-[10px] font-bold px-3 py-1.5 rounded-full">ประกาศผลแล้ว</span>
+</div>
+<div class="text-center mb-8">
+<p class="text-xs text-white/80 mb-3 font-medium tracking-widest">รางวัลที่ 1</p>
+<div class="flex justify-center gap-2">
+<div class="w-11 h-11 bg-white rounded-full flex items-center justify-center text-primary font-bold text-xl">1</div>
+<div class="w-11 h-11 bg-white rounded-full flex items-center justify-center text-primary font-bold text-xl">2</div>
+<div class="w-11 h-11 bg-white rounded-full flex items-center justify-center text-primary font-bold text-xl">3</div>
+<div class="w-11 h-11 bg-white rounded-full flex items-center justify-center text-primary font-bold text-xl">4</div>
+<div class="w-11 h-11 bg-white rounded-full flex items-center justify-center text-primary font-bold text-xl">5</div>
+<div class="w-11 h-11 bg-white rounded-full flex items-center justify-center text-primary font-bold text-xl">6</div>
+</div>
+</div>
+<div class="grid grid-cols-3 gap-2 text-center pt-6 border-t border-white/10">
+<div>
+<p class="text-[10px] text-white/60 mb-1">3 ตัวหน้า</p>
+<p class="font-bold text-lg tracking-wider">123 456</p>
+</div>
+<div>
+<p class="text-[10px] text-white/60 mb-1">2 ตัวล่าง</p>
+<p class="font-bold text-lg tracking-wider">88</p>
+</div>
+<div>
+<p class="text-[10px] text-white/60 mb-1">3 ตัวท้าย</p>
+<p class="font-bold text-lg tracking-wider">789 012</p>
+</div>
+</div>
+</div>
+</section>
+<!-- Popular Lottery -->
+<section>
+<div class="flex items-center justify-between mb-5">
+<div class="flex items-center gap-2">
+<h2 class="text-lg font-bold">หวยยอดนิยม</h2>
+<span class="material-icons text-primary text-[20px]">trending_up</span>
+</div>
+<a class="capsule-view-all" href="#">
+<span>ดูทั้งหมด</span>
+<span class="material-icons text-[14px]">chevron_right</span>
+</a>
+</div>
+<div class="flex gap-5 overflow-x-auto pb-2 no-scrollbar -mx-4 px-4">
+<!-- Item 1 -->
+<div class="min-w-[120px] flex flex-col items-center">
+<div class="w-24 h-24 rounded-full lottery-circle-bg flex items-center justify-center mb-3 border border-gray-50 p-4">
+<img alt="Thai" class="w-full h-full object-contain" src="https://play-lh.googleusercontent.com/4pg4yiOE00PNQGeovUPxL_svNuhBej5poDY9Ts6V9Qd_BSaWwcDLv8kFbsGAq_9isuI=w240-h480-rw"/>
+</div>
+<h3 class="font-bold text-sm mb-1">หวยรัฐบาล</h3>
+<div class="flex items-center gap-1 text-accent-red text-[11px] font-bold mb-3">
+<span class="material-icons text-[12px]">schedule</span>
+<span class="countdown" data-time="8130">02:15:30</span>
+</div>
+<button class="w-full primary-btn-gradient text-white py-2 rounded-full text-[11px] font-bold active:scale-95 transition-transform">แทงเลย</button>
+</div>
+<!-- Item 2 -->
+<div class="min-w-[120px] flex flex-col items-center">
+<div class="w-24 h-24 rounded-full lottery-circle-bg flex items-center justify-center mb-3 border border-gray-50 p-4">
+<span class="material-icons text-4xl text-primary">public</span>
+</div>
+<h3 class="font-bold text-sm mb-1">หวยฮานอย</h3>
+<div class="flex items-center gap-1 text-accent-red text-[11px] font-bold mb-3">
+<span class="material-icons text-[12px]">schedule</span>
+<span class="countdown" data-time="4500">01:15:00</span>
+</div>
+<button class="w-full primary-btn-gradient text-white py-2 rounded-full text-[11px] font-bold active:scale-95 transition-transform">แทงเลย</button>
+</div>
+<!-- Item 3 -->
+<div class="min-w-[120px] flex flex-col items-center">
+<div class="w-24 h-24 rounded-full lottery-circle-bg flex items-center justify-center mb-3 border border-gray-50 p-4">
+<span class="material-icons text-4xl text-primary">flag</span>
+</div>
+<h3 class="font-bold text-sm mb-1">หวยลาว</h3>
+<div class="flex items-center gap-1 text-accent-red text-[11px] font-bold mb-3">
+<span class="material-icons text-[12px]">schedule</span>
+<span class="countdown" data-time="12000">03:20:00</span>
+</div>
+<button class="w-full primary-btn-gradient text-white py-2 rounded-full text-[11px] font-bold active:scale-95 transition-transform">แทงเลย</button>
+</div>
+</div>
+</section>
+<!-- Trending Section -->
+<section>
+<div class="flex items-center gap-2 mb-5">
+<span class="material-icons text-accent-red">local_fire_department</span>
+<h2 class="text-lg font-bold">มาแรง</h2>
+</div>
+<div class="bg-white rounded-3xl overflow-hidden border border-gray-50 flex items-center p-4 gap-4">
+<div class="w-24 h-24 rounded-2xl overflow-hidden shrink-0">
+<img alt="Quick" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCOl-496cN5xdqKU29aDdVFIej4GuG_Yb6m8ADXVvjCh8x5PNuQ93TUE69IDeFDCcaT9hqSshZezLpqmFlA1fjNqaQtqwD9h8FDWDP2eL_HIcp7omp_CdF7GXTLqrH7KpY09SeNqxxz7RV3Xg_dY7Ij1buw6mu9Ec4Tli0_blZ0e33GiweVgw-b2fBuIjGkprFeXG2nd0Hc3vBN3wud_HMlI-hJzEA3_6HLaUbt1YY08rYmlhm5jAyRsDksyB3kvDyHDKFNpH3yWw"/>
+</div>
+<div class="flex-1">
+<div class="flex items-center gap-2 mb-1">
+<h4 class="font-bold text-md">หวยไทย 1 นาที</h4>
+<span class="bg-primary text-white text-[8px] px-2 py-0.5 rounded-full font-bold">PREMIUM</span>
+</div>
+<p class="text-xs text-gray-500 mb-3">ออกผลรวดเร็ว ทุก 1 นาที เล่นง่าย ได้จริง</p>
+<button class="primary-btn-gradient text-white px-5 py-1.5 rounded-full text-[11px] font-bold">เล่นเลย</button>
+</div>
+</div>
+</section>
+<!-- Special Payout Rates Section -->
+<section class="bg-emerald-treasury rounded-[2.5rem] p-6 overflow-hidden relative">
+<div class="flex items-center justify-between mb-6">
+<h2 class="text-xl font-bold text-white">อัตราจ่ายพิเศษ</h2>
+<div class="bg-white/10 backdrop-blur-md px-4 py-1.5 rounded-full border border-white/10">
+<span class="text-[10px] text-white font-bold">สูงสุด 10,000</span>
+</div>
+</div>
+<div class="overflow-hidden">
+<div class="flex animate-marquee-payout whitespace-nowrap gap-3">
+<!-- Payout Card 1 -->
+<div class="min-w-[140px] bg-white rounded-2xl flex flex-col items-center justify-center p-4 text-center shrink-0 border-none shadow-none">
+<p class="text-[10px] text-gray-400 font-bold mb-1">สามตัวตรง</p>
+<p class="text-2xl font-black text-accent-red leading-tight">950</p>
+<p class="text-[9px] text-gray-400 font-bold mb-3">บาทละ</p>
+<div class="flex items-center gap-1.5">
+<img class="w-3.5 h-3.5" src="https://lh3.googleusercontent.com/aida/ADBb0ugEuF0yZYDIuP2IxcB73hvCJ3cGYsYKqG7u62YBmKlm1J8jLS0ZM4B_WRTHk50p1CD5RZNeieJpib5low97oRcWDf3OVg24UI0GJeoQnIQgAbrhdze2PtU_8J2QY_ijiHirVH470MHPj1nmh9ip8UgAoizlVElm3b6CgfuGXiz__WHJ50Isr4rAmsn4DunYzNT4yfl7PsHvwsTiueDqOzggsVrCZra0S9zhSvgP74XVzz6S1wKpaMaapxPnz4AUWrbTtKVWmjQp"/>
+<span class="text-[8px] font-black text-emerald-treasury">TH-LOTTO</span>
+</div>
+</div>
+<!-- Payout Card 2 -->
+<div class="min-w-[140px] bg-white rounded-2xl flex flex-col items-center justify-center p-4 text-center shrink-0 border-none shadow-none">
+<p class="text-[10px] text-gray-400 font-bold mb-1">สี่ตัวตรง</p>
+<p class="text-2xl font-black text-accent-red leading-tight">10,000</p>
+<p class="text-[9px] text-gray-400 font-bold mb-3">บาทละ</p>
+<div class="flex items-center gap-1.5">
+<img class="w-3.5 h-3.5" src="https://lh3.googleusercontent.com/aida/ADBb0ugEuF0yZYDIuP2IxcB73hvCJ3cGYsYKqG7u62YBmKlm1J8jLS0ZM4B_WRTHk50p1CD5RZNeieJpib5low97oRcWDf3OVg24UI0GJeoQnIQgAbrhdze2PtU_8J2QY_ijiHirVH470MHPj1nmh9ip8UgAoizlVElm3b6CgfuGXiz__WHJ50Isr4rAmsn4DunYzNT4yfl7PsHvwsTiueDqOzggsVrCZra0S9zhSvgP74XVzz6S1wKpaMaapxPnz4AUWrbTtKVWmjQp"/>
+<span class="text-[8px] font-black text-emerald-treasury">TH-LOTTO</span>
+</div>
+</div>
+<!-- Payout Card 3 -->
+<div class="min-w-[140px] bg-white rounded-2xl flex flex-col items-center justify-center p-4 text-center shrink-0 border-none shadow-none">
+<p class="text-[10px] text-gray-400 font-bold mb-1">สองตัวบน/ล่าง</p>
+<p class="text-2xl font-black text-accent-red leading-tight">100</p>
+<p class="text-[9px] text-gray-400 font-bold mb-3">บาทละ</p>
+<div class="flex items-center gap-1.5">
+<img class="w-3.5 h-3.5" src="https://lh3.googleusercontent.com/aida/ADBb0ugEuF0yZYDIuP2IxcB73hvCJ3cGYsYKqG7u62YBmKlm1J8jLS0ZM4B_WRTHk50p1CD5RZNeieJpib5low97oRcWDf3OVg24UI0GJeoQnIQgAbrhdze2PtU_8J2QY_ijiHirVH470MHPj1nmh9ip8UgAoizlVElm3b6CgfuGXiz__WHJ50Isr4rAmsn4DunYzNT4yfl7PsHvwsTiueDqOzggsVrCZra0S9zhSvgP74XVzz6S1wKpaMaapxPnz4AUWrbTtKVWmjQp"/>
+<span class="text-[8px] font-black text-emerald-treasury">TH-LOTTO</span>
+</div>
+</div>
+<!-- Duplicate cards for infinite effect -->
+<!-- Payout Card 1 (Dup) -->
+<div class="min-w-[140px] bg-white rounded-2xl flex flex-col items-center justify-center p-4 text-center shrink-0 border-none shadow-none">
+<p class="text-[10px] text-gray-400 font-bold mb-1">สามตัวตรง</p>
+<p class="text-2xl font-black text-accent-red leading-tight">950</p>
+<p class="text-[9px] text-gray-400 font-bold mb-3">บาทละ</p>
+<div class="flex items-center gap-1.5">
+<img class="w-3.5 h-3.5" src="https://lh3.googleusercontent.com/aida/ADBb0ugEuF0yZYDIuP2IxcB73hvCJ3cGYsYKqG7u62YBmKlm1J8jLS0ZM4B_WRTHk50p1CD5RZNeieJpib5low97oRcWDf3OVg24UI0GJeoQnIQgAbrhdze2PtU_8J2QY_ijiHirVH470MHPj1nmh9ip8UgAoizlVElm3b6CgfuGXiz__WHJ50Isr4rAmsn4DunYzNT4yfl7PsHvwsTiueDqOzggsVrCZra0S9zhSvgP74XVzz6S1wKpaMaapxPnz4AUWrbTtKVWmjQp"/>
+<span class="text-[8px] font-black text-emerald-treasury">TH-LOTTO</span>
+</div>
+</div>
+<!-- Payout Card 2 (Dup) -->
+<div class="min-w-[140px] bg-white rounded-2xl flex flex-col items-center justify-center p-4 text-center shrink-0 border-none shadow-none">
+<p class="text-[10px] text-gray-400 font-bold mb-1">สี่ตัวตรง</p>
+<p class="text-2xl font-black text-accent-red leading-tight">10,000</p>
+<p class="text-[9px] text-gray-400 font-bold mb-3">บาทละ</p>
+<div class="flex items-center gap-1.5">
+<img class="w-3.5 h-3.5" src="https://lh3.googleusercontent.com/aida/ADBb0ugEuF0yZYDIuP2IxcB73hvCJ3cGYsYKqG7u62YBmKlm1J8jLS0ZM4B_WRTHk50p1CD5RZNeieJpib5low97oRcWDf3OVg24UI0GJeoQnIQgAbrhdze2PtU_8J2QY_ijiHirVH470MHPj1nmh9ip8UgAoizlVElm3b6CgfuGXiz__WHJ50Isr4rAmsn4DunYzNT4yfl7PsHvwsTiueDqOzggsVrCZra0S9zhSvgP74XVzz6S1wKpaMaapxPnz4AUWrbTtKVWmjQp"/>
+<span class="text-[8px] font-black text-emerald-treasury">TH-LOTTO</span>
+</div>
+</div>
+<!-- Payout Card 3 (Dup) -->
+<div class="min-w-[140px] bg-white rounded-2xl flex flex-col items-center justify-center p-4 text-center shrink-0 border-none shadow-none">
+<p class="text-[10px] text-gray-400 font-bold mb-1">สองตัวบน/ล่าง</p>
+<p class="text-2xl font-black text-accent-red leading-tight">100</p>
+<p class="text-[9px] text-gray-400 font-bold mb-3">บาทละ</p>
+<div class="flex items-center gap-1.5">
+<img class="w-3.5 h-3.5" src="https://lh3.googleusercontent.com/aida/ADBb0ugEuF0yZYDIuP2IxcB73hvCJ3cGYsYKqG7u62YBmKlm1J8jLS0ZM4B_WRTHk50p1CD5RZNeieJpib5low97oRcWDf3OVg24UI0GJeoQnIQgAbrhdze2PtU_8J2QY_ijiHirVH470MHPj1nmh9ip8UgAoizlVElm3b6CgfuGXiz__WHJ50Isr4rAmsn4DunYzNT4yfl7PsHvwsTiueDqOzggsVrCZra0S9zhSvgP74XVzz6S1wKpaMaapxPnz4AUWrbTtKVWmjQp"/>
+<span class="text-[8px] font-black text-emerald-treasury">TH-LOTTO</span>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- 3D Lucky Wheel Banner -->
+<section>
+<div class="relative rounded-3xl overflow-hidden h-44 group cursor-pointer active:scale-[0.98] transition-transform">
+<img alt="Lucky Wheel" class="absolute inset-0 w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBE_XhmAUlmz16WTp7uaSwSysyYQNU3kpaWipJyEx7S1JD1GlqT3ged1ngCO0SCNk7af7h4bUNPwb4xSS6vnFTuG9v-rGBDf15x9mA1gIH60sGwGXXmheJfEhZiY5TUWKR0z_00HQWSxsvlsp2XDKU76uXjpdBBKiqKSRBBgrswuNnD2xX_Tcj6ghPYL3L5O7EZSru3jnbXbat9UGEaCIqDq2YWV8_QF_zwZq3yyNhV2d1XBXheUgDMNHyedaapayHFcBi19040iQ"/>
+<div class="absolute inset-0 bg-black/10"></div>
+<div class="absolute bottom-4 right-6">
+<button class="bg-white text-primary px-8 py-2 rounded-full font-bold text-sm shadow-xl flex items-center gap-2">
+<span class="material-icons text-sm">casino</span>
+                    หมุนเลย!
+                </button>
+</div>
+</div>
+</section>
+<!-- Special Promotions -->
+<section>
+<div class="flex items-center justify-between mb-5">
+<div class="flex items-center gap-2">
+<h2 class="text-lg font-bold">โปรโมชั่นพิเศษ</h2>
+<span class="material-icons text-primary text-[20px]">loyalty</span>
+</div>
+<a class="capsule-view-all" href="#">
+<span>ดูทั้งหมด</span>
+<span class="material-icons text-[14px]">chevron_right</span>
+</a>
+</div>
+<div class="rounded-3xl overflow-hidden smooth-scroll flex no-scrollbar snap-x snap-mandatory overflow-x-auto" id="promo-slider">
+<!-- Promo 1 -->
+<div class="min-w-full relative snap-center flex-shrink-0 cursor-pointer" onclick="goToDepositWithAmount(500)">
+<div class="h-40 bg-gradient-to-r from-primary to-primary-dark p-6 flex flex-col justify-between text-white">
+<div>
+<h3 class="text-xl font-bold mb-1">แนะนำเพื่อน รับโบนัส</h3>
+<div class="flex items-center gap-2">
+<span class="text-accent-gold font-black text-3xl">0.6%</span>
+<span class="bg-white/20 px-2 py-0.5 rounded text-[10px] font-bold">จากยอดเดิมพัน</span>
+</div>
+</div>
+<div class="flex justify-between items-center">
+<p class="text-[11px] text-white/80">รับส่วนแบ่งไม่อั้น ยิ่งชวนยิ่งได้</p>
+<button class="bg-white text-primary px-4 py-1.5 rounded-full text-xs font-bold">รับโปรโมชั่น</button>
+</div>
+</div>
+</div>
+<!-- Promo 2 -->
+<div class="min-w-full relative snap-center flex-shrink-0 cursor-pointer" onclick="goToDepositWithAmount(1000)">
+<div class="h-40 bg-gradient-to-r from-accent-red to-red-900 p-6 flex flex-col justify-between text-white">
+<div>
+<h3 class="text-xl font-bold mb-1">สมาชิกใหม่ รับเครดิตฟรี</h3>
+<div class="flex items-center gap-2">
+<span class="text-white font-black text-3xl">100</span>
+<span class="bg-white/20 px-2 py-0.5 rounded text-[10px] font-bold">บาททันที</span>
+</div>
+</div>
+<div class="flex justify-between items-center">
+<p class="text-[11px] text-white/80">เพียงฝากครั้งแรกขั้นต่ำ 300 บาท</p>
+<button class="bg-white text-accent-red px-4 py-1.5 rounded-full text-xs font-bold">รับโปรโมชั่น</button>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Articles & News -->
+<section>
+<div class="flex items-center justify-between mb-5">
+<div class="flex items-center gap-2">
+<h2 class="text-lg font-bold">บทความและข่าวสาร</h2>
+<span class="material-icons text-primary text-[20px]">newspaper</span>
+</div>
+<a class="capsule-view-all" href="#">
+<span>ดูทั้งหมด</span>
+<span class="material-icons text-[14px]">chevron_right</span>
+</a>
+</div>
+<div class="bg-white rounded-3xl overflow-hidden border border-gray-50 group shadow-none">
+<div class="h-44 relative">
+<img alt="News" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBcxihAZw-dkDidV--5la9GBHlrPK0Pc3wOHcbDeloFUkGCMVE7i-1DDPJfrPGq52WodowfWE4uUikQGLoT5GdcUVJs4xGeP-yy4j7knWToBPN0iRE0vRDXKOtQZYQFEnG12ZJPVluLDBVZgSmJSIr0hRGkKTEjeJb5DNMR9ULeg2x0UaEZcjuAtGVCoOhKACACS9XNfl9RhqV9iJICPX9Xrt3S5MgcpDiHUqtTCo9MkinUYkX43Q-iEzF7yHHc0NEeM1FpJCv2ZA"/>
+<div class="absolute top-4 left-4">
+<span class="bg-accent-red text-white text-[10px] font-bold px-3 py-1 rounded-full uppercase">ข่าวประกาศ</span>
+</div>
+</div>
+<div class="p-6">
+<h3 class="font-bold text-md mb-2">ตรวจสอบรางวัลใหญ่ งวดล่าสุด และวิธีขึ้นเงินรางวัล</h3>
+<p class="text-xs text-gray-400 line-clamp-2 mb-4 leading-relaxed">ตรวจสอบรายชื่อผู้โชคดีที่ได้รับรางวัลใหญ่และวิธีการขึ้นเงินรางวัลที่สะดวกที่สุดผ่านระบบอัตโนมัติ...</p>
+<button class="text-primary text-sm font-bold flex items-center gap-1">
+                    อ่านต่อ
+                    <span class="material-icons text-sm">arrow_forward</span>
+</button>
+</div>
+</div>
+</section>
+</main>
+<!-- Bottom Navigation -->
+<nav class="fixed bottom-0 left-0 right-0 bg-white border-t border-gray-50 px-2 py-2 pb-safe z-50">
+<div class="flex justify-around items-center h-14">
+<a class="flex flex-col items-center p-2 text-primary relative w-16" href="#">
+<div class="nav-active-bg absolute inset-0 scale-75"></div>
+<span class="material-icons text-2xl mb-0.5 z-10">home</span>
+<span class="text-[10px] font-bold z-10">หน้าแรก</span>
+</a>
+<a class="flex flex-col items-center p-2 text-gray-400 w-16" href="#">
+<span class="material-icons text-2xl mb-0.5">confirmation_number</span>
+<span class="text-[10px] font-medium">แทงหวย</span>
+</a>
+<a class="flex flex-col items-center p-2 text-gray-400 w-16" href="#">
+<span class="material-icons text-2xl mb-0.5">emoji_events</span>
+<span class="text-[10px] font-medium">ผลรางวัล</span>
+</a>
+<a class="flex flex-col items-center p-2 text-gray-400 w-16" href="#">
+<span class="material-icons text-2xl mb-0.5">account_balance_wallet</span>
+<span class="text-[10px] font-medium">กระเป๋า</span>
+</a>
+<a class="flex flex-col items-center p-2 text-gray-400 w-16" href="#">
+<span class="material-icons text-2xl mb-0.5">person</span>
+<span class="text-[10px] font-medium">โปรไฟล์</span>
+</a>
+</div>
+</nav>
+<script>
+    function startAutoScroll(elementId, duration) {
+        const slider = document.getElementById(elementId);
+        if (!slider) return;
+        let index = 0;
+        
+        setInterval(() => {
+            const children = slider.children;
+            const childCount = children.length;
+            if (childCount <= 1) return;
+            
+            index = (index + 1) % childCount;
+            const scrollAmount = index * slider.offsetWidth;
+            
+            slider.scrollTo({
+                left: scrollAmount,
+                behavior: 'smooth'
+            });
+        }, duration);
+    }
+
+    function goToDepositWithAmount(amount) {
+        alert('กำลังพาคุณไปยังหน้าฝากเงิน พร้อมโปรโมชั่นแนะนำ ' + amount + ' บาท');
+        window.location.href = '/deposit?prefill=' + amount;
+    }
+
+    window.addEventListener('load', () => {
+        startAutoScroll('hero-slider', 4000);
+        startAutoScroll('promo-slider', 3000);
+        
+        // Countdown Logic
+        const countdownElements = document.querySelectorAll('.countdown');
+        countdownElements.forEach(el => {
+            let time = parseInt(el.getAttribute('data-time'));
+            setInterval(() => {
+                time--;
+                if (time < 0) return;
+                let h = Math.floor(time / 3600);
+                let m = Math.floor((time % 3600) / 60);
+                let s = time % 60;
+                el.textContent = `${h.toString().padStart(2, '0')}:${m.toString().padStart(2, '0')}:${s.toString().padStart(2, '0')}`;
+            }, 1000);
+        });
+    });
+</script>
+</body></html>

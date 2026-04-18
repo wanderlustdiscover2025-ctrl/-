@@ -1,0 +1,634 @@
+<!DOCTYPE html>
+
+<html class="light" lang="th"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Thai Premium Detailed Results</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Prompt:wght@300;400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#137c10",
+                        "emerald-deep": "#064e3b",
+                        "background-light": "#ffffff",
+                    },
+                    fontFamily: {
+                        "sans": ["Prompt", "sans-serif"]
+                    },
+                    borderRadius: {
+                        "DEFAULT": "0.5rem",
+                        "lg": "1rem",
+                        "xl": "1.5rem",
+                        "2xl": "2rem",
+                        "3xl": "2.5rem",
+                        "full": "9999px"
+                    }
+                },
+            },
+        }
+    </script>
+<style type="text/tailwindcss">
+        body {
+            font-family: 'Prompt', sans-serif;
+            -webkit-tap-highlight-color: transparent;
+            background-color: #ffffff;
+        }
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .nav-active .material-symbols-outlined {
+            font-variation-settings: 'FILL' 1;
+        }
+        /* Removing shadows as per request */
+        .shadow-premium, .shadow-2xl, .shadow-gold-glow {
+            box-shadow: none !important;
+        }
+    </style>
+<style>
+        body {
+            min-height: max(884px, 100dvh);
+        }
+    </style>
+</head>
+<body class="text-slate-900 min-h-screen flex flex-col">
+<div class="fixed top-0 left-0 right-0 h-10 bg-white/80 backdrop-blur-md z-[60]"></div>
+<header class="sticky top-0 z-50 bg-white/80 backdrop-blur-md px-6 py-4 pt-10 flex items-center justify-between border-b border-slate-100">
+<button class="w-10 h-10 flex items-center justify-start">
+<span class="material-symbols-outlined text-slate-900">menu</span>
+</button>
+<h1 class="text-xl font-bold tracking-tight text-slate-900">ผลรางวัล</h1>
+<button class="w-10 h-10 flex items-center justify-end relative">
+<span class="material-symbols-outlined text-slate-900">notifications</span>
+<span class="absolute top-2 right-1 w-2 h-2 bg-red-500 rounded-full border-2 border-white"></span>
+</button>
+</header>
+<main class="flex-1 overflow-y-auto px-6 pb-40">
+<div class="pt-6 pb-4 text-center">
+<div class="flex items-center justify-center gap-2 mb-1">
+<img alt="TH LOTTO" class="w-6 h-6 rounded-full" src="https://lh3.googleusercontent.com/aida/ADBb0ui4BEkG0-o98wv_V1wfVTlQyfZRfpRlJBrUXuZrEe2H3idRzJmk2FmFCgQHNo7jbY9WFwakd3qCyt9EYMsNGEiZWuCrI3QFhsZM-mcf8MN77nk8cvVG2TPTnTQ7LCnfXQgR-x3Whq67WrxizoUbdiMxFRfhVVk8rZXIdBwuU4QjI0QTKUiafZ50uXfQO7sjk_T9lpi_isozGR9By6DXlTx-PKP5q_Yv7Ljjk5y7KcvlrzRqQb-sWog5zhv5pv9waqg3Ur-FJY70"/>
+<p class="text-primary font-bold text-xs tracking-[0.2em] uppercase">TH-LOTTO PREMIUM</p>
+</div>
+</div>
+<div class="flex gap-3 mb-6">
+<button class="flex-1 py-2.5 px-6 bg-slate-50 rounded-full border border-slate-100 flex items-center justify-center gap-2 transition-all">
+<span class="w-2 h-2 rounded-full bg-primary"></span>
+<span class="font-bold text-primary">วันนี้</span>
+</button>
+<button class="flex-1 py-2.5 px-6 bg-slate-50/50 rounded-full flex items-center justify-center gap-2 text-slate-400">
+<span class="font-medium">งวดที่แล้ว</span>
+</button>
+</div>
+<!-- Thai Government Lottery Result Card -->
+<section class="mb-8">
+<div class="bg-emerald-deep rounded-[2.5rem] overflow-hidden text-white border border-emerald-900/10">
+<div class="p-6">
+<div class="flex justify-between items-start mb-4">
+<div class="flex items-center gap-3">
+<div class="w-12 h-12 rounded-full bg-white/20 p-1 flex items-center justify-center overflow-hidden">
+<img alt="Government Crest" class="w-full h-full object-contain" src="https://play-lh.googleusercontent.com/4pg4yiOE00PNQGeovUPxL_svNuhBej5poDY9Ts6V9Qd_BSaWwcDLv8kFbsGAq_9isuI=w240-h480-rw"/>
+</div>
+<div>
+<h2 class="text-lg font-bold">หวยรัฐบาล</h2>
+<p class="text-white/70 text-[10px] font-medium">งวดประจำวันที่ 16/3/2569</p>
+</div>
+</div>
+<div class="bg-white/20 backdrop-blur-sm text-white px-3 py-1 rounded-full text-[10px] font-bold">ประกาศผลแล้ว</div>
+</div>
+<div class="mb-6 text-center">
+<p class="text-white/80 text-[11px] font-medium mb-3">รางวัลที่ 1</p>
+<div class="flex justify-center gap-1.5">
+<span class="w-10 h-10 bg-white rounded-full flex items-center justify-center text-emerald-deep font-bold text-xl">8</span>
+<span class="w-10 h-10 bg-white rounded-full flex items-center justify-center text-emerald-deep font-bold text-xl">3</span>
+<span class="w-10 h-10 bg-white rounded-full flex items-center justify-center text-emerald-deep font-bold text-xl">3</span>
+<span class="w-10 h-10 bg-white rounded-full flex items-center justify-center text-emerald-deep font-bold text-xl">0</span>
+<span class="w-10 h-10 bg-white rounded-full flex items-center justify-center text-emerald-deep font-bold text-xl">0</span>
+<span class="w-10 h-10 bg-white rounded-full flex items-center justify-center text-emerald-deep font-bold text-xl">9</span>
+</div>
+</div>
+<div class="h-px bg-white/10 mb-5"></div>
+<div class="grid grid-cols-3 gap-2 text-center">
+<div>
+<p class="text-white/60 text-[9px] font-medium mb-1">3 ตัวหน้า</p>
+<div class="text-base font-bold">510 983</div>
+</div>
+<div>
+<p class="text-white/60 text-[9px] font-medium mb-1">2 ตัวล่าง</p>
+<div class="text-xl font-bold">64</div>
+</div>
+<div>
+<p class="text-white/60 text-[9px] font-medium mb-1">3 ตัวท้าย</p>
+<div class="text-base font-bold">439 954</div>
+</div>
+</div>
+</div>
+</div>
+<button class="w-full mt-3 py-3.5 bg-primary text-white rounded-2xl font-bold text-sm flex items-center justify-center gap-2 active:scale-[0.98] transition-all">
+<span>ตรวจรางวัลอย่างละเอียด</span>
+<span class="material-symbols-outlined text-base">chevron_right</span>
+</button>
+</section>
+<section>
+<div class="flex items-center justify-between mb-4">
+<h3 class="text-base font-bold text-slate-900">ผลหวยอื่นๆ</h3>
+<button class="text-primary text-xs font-bold flex items-center gap-1">ดูทั้งหมด <span class="material-symbols-outlined text-xs">keyboard_arrow_right</span></button>
+</div>
+<div class="space-y-3">
+<!-- Lao Development -->
+<div class="bg-white p-4 rounded-2xl border border-slate-100">
+<div class="flex items-center justify-between mb-3">
+<div class="flex items-center gap-3">
+<div class="w-10 h-10 rounded-full overflow-hidden flex items-center justify-center bg-slate-50">
+<img alt="Lao Development" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBM9AaOe5lrmXUs8dSTWHUWYnhk25lmg8cZqgSIKkruEemkJMUeb5EFM7ZtK3cykVMXlixeaPMlHG0UQBgfxlR-kEuG2Gx6xwfCTHCRKWmewbufukAe9E7ROJtjVZQ8Z0wQNnS42aqvE61cYRO4Tsy1Io0QX6D_w2AnIrpKvIfA5wl04-mTfxGfAXok1p3Gd8VUdCRU7P67w4SmH4BwF55YzPFjrwa40OdIYgIJHw4JhEYplWTgpIQbbDTEBgFizjSj6g1UZS_AQw"/>
+</div>
+<div>
+<h4 class="font-bold text-slate-900 text-sm">หวยลาวพัฒนา</h4>
+<p class="text-[9px] text-slate-400 font-medium">19/3/2569</p>
+</div>
+</div>
+</div>
+<div class="grid grid-cols-3 gap-2">
+<div class="text-center bg-slate-50 p-1.5 rounded-xl border border-slate-100">
+<p class="text-[7px] text-slate-400 font-bold uppercase">เลขรางวัล</p>
+<p class="text-xs font-bold text-slate-800">4579</p>
+</div>
+<div class="text-center bg-slate-50 p-1.5 rounded-xl border border-slate-100">
+<p class="text-[7px] text-slate-400 font-bold uppercase">3 ตัวบน</p>
+<p class="text-xs font-bold text-slate-800">579</p>
+</div>
+<div class="text-center bg-primary/5 p-1.5 rounded-xl border border-primary/10">
+<p class="text-[7px] text-primary font-bold uppercase">2 ตัวล่าง</p>
+<p class="text-xs font-bold text-primary">45</p>
+</div>
+</div>
+</div>
+<!-- Hanoi VIP -->
+<div class="bg-white p-4 rounded-2xl border border-slate-100">
+<div class="flex items-center justify-between mb-3">
+<div class="flex items-center gap-3">
+<div class="w-10 h-10 rounded-full overflow-hidden flex items-center justify-center bg-slate-50">
+<img alt="Hanoi VIP" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBWi8QOOX9B1bmmysU_kuqlraIZ2ZgF5dOZamYPFcg_uLohSg9rBq2ul1Dr0SaUVoYDSRHOgvcyPYKZGIhYhPcdCBDg3-hqXaHknTuwdlTxRKi8EvvtTBQjdiqcmo4SBSAkCmdMpZt4st2JjwfQA9UqUWGmPd0hcqsBVoDzuASFrkAM5l5cUH_-rSw3Jn_EymKBi6B0TrNmLwadhL0tsN-Z39srSOd7GIo0i9BSGhIx-iOnSbBxwsSAYS1v6m4GWM_usmyaiOFBPw"/>
+</div>
+<div>
+<h4 class="font-bold text-slate-900 text-sm">ฮานอย VIP</h4>
+<p class="text-[9px] text-slate-400 font-medium">19/3/2569</p>
+</div>
+</div>
+</div>
+<div class="grid grid-cols-4 gap-2">
+<div class="text-center bg-slate-50 p-1.5 rounded-xl border border-slate-100">
+<p class="text-[7px] text-slate-400 font-bold uppercase">รางวัล</p>
+<p class="text-xs font-bold text-slate-800">6581</p>
+</div>
+<div class="text-center bg-slate-50 p-1.5 rounded-xl border border-slate-100">
+<p class="text-[7px] text-slate-400 font-bold uppercase">3 บน</p>
+<p class="text-xs font-bold text-slate-800">581</p>
+</div>
+<div class="text-center bg-primary/5 p-1.5 rounded-xl border border-primary/10">
+<p class="text-[7px] text-primary font-bold uppercase">2 ล่าง</p>
+<p class="text-xs font-bold text-primary">81</p>
+</div>
+<div class="text-center bg-slate-50 p-1.5 rounded-xl border border-slate-100">
+<p class="text-[7px] text-slate-400 font-bold uppercase">4 ตัว</p>
+<p class="text-xs font-bold text-slate-800">50</p>
+</div>
+</div>
+</div>
+<!-- Hanoi Normal -->
+<div class="bg-white p-4 rounded-2xl border border-slate-100">
+<div class="flex items-center justify-between mb-3">
+<div class="flex items-center gap-3">
+<div class="w-10 h-10 rounded-full overflow-hidden flex items-center justify-center bg-slate-50">
+<img alt="Hanoi Normal" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCua9Sx1jXX8eyBkopf4UtsFDUtveSajYGjJvzKx-jN9KqEGCvnQIOLMDbToJL4l9VBLidEIf5GbdD7XYqSMsliCFjbKzmdiZ2Zkf9obMcbDYkyPOvMK8_pLrsSQUh_iB3_frQvxlZDOoxt3i16_-leO0oH0elnq-mZyJNi_tgRfmcrIurZ1OfVIaEjkYGNezjeM9WW7MuWTQSV43_YVX9N8CgTCNdBYkN-IRXFJ8Ig7wIDDdIOMCkvSC3oBtk372ZAn2xTJWCDrA"/>
+</div>
+<div>
+<h4 class="font-bold text-slate-900 text-sm">ฮานอยปกติ</h4>
+<p class="text-[9px] text-slate-400 font-medium">19/3/2569</p>
+</div>
+</div>
+</div>
+<div class="grid grid-cols-4 gap-2">
+<div class="text-center bg-slate-50 p-1.5 rounded-xl border border-slate-100">
+<p class="text-[7px] text-slate-400 font-bold uppercase">รางวัล</p>
+<p class="text-xs font-bold text-slate-800">5495</p>
+</div>
+<div class="text-center bg-slate-50 p-1.5 rounded-xl border border-slate-100">
+<p class="text-[7px] text-slate-400 font-bold uppercase">3 บน</p>
+<p class="text-xs font-bold text-slate-800">495</p>
+</div>
+<div class="text-center bg-primary/5 p-1.5 rounded-xl border border-primary/10">
+<p class="text-[7px] text-primary font-bold uppercase">2 ล่าง</p>
+<p class="text-xs font-bold text-primary">95</p>
+</div>
+<div class="text-center bg-slate-50 p-1.5 rounded-xl border border-slate-100">
+<p class="text-[7px] text-slate-400 font-bold uppercase">4 ตัว</p>
+<p class="text-xs font-bold text-slate-800">94</p>
+</div>
+</div>
+</div>
+<!-- Hanoi Special -->
+<div class="bg-white p-4 rounded-2xl border border-slate-100">
+<div class="flex items-center justify-between mb-3">
+<div class="flex items-center gap-3">
+<div class="w-10 h-10 rounded-full overflow-hidden flex items-center justify-center bg-slate-50">
+<img alt="Hanoi Special" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDnyyIjdZSQIaTe7Oewy7J9MyHwD8VGZ4sOtcWUojVG-PuIQTKZ46ngEkS-u5NwLJBPKGmcjQEHiEVpuJDQ6H0pQc5yfyRr38UD_HdrqYnKRRHQ-I560_3F9O0osVEpVed1BFT3Hc0JJuITt4KV0yb-UDTWYxYKOLE9XZ7AM5Xq5E8ewR486-p6uHgtn8EHNbMVVYQ5sWayuxInf33QZ_bUAjHnspgBhum3SUPViX3NTFvLMT9eQtHNt5dynKX5hHXhiQZZWOlXkg"/>
+</div>
+<div>
+<h4 class="font-bold text-slate-900 text-sm">ฮานอยพิเศษ</h4>
+<p class="text-[9px] text-slate-400 font-medium">19/3/2569</p>
+</div>
+</div>
+</div>
+<div class="grid grid-cols-4 gap-2">
+<div class="text-center bg-slate-50 p-1.5 rounded-xl border border-slate-100">
+<p class="text-[7px] text-slate-400 font-bold uppercase">รางวัล</p>
+<p class="text-xs font-bold text-slate-800">7337</p>
+</div>
+<div class="text-center bg-slate-50 p-1.5 rounded-xl border border-slate-100">
+<p class="text-[7px] text-slate-400 font-bold uppercase">3 บน</p>
+<p class="text-xs font-bold text-slate-800">337</p>
+</div>
+<div class="text-center bg-primary/5 p-1.5 rounded-xl border border-primary/10">
+<p class="text-[7px] text-primary font-bold uppercase">2 ล่าง</p>
+<p class="text-xs font-bold text-primary">37</p>
+</div>
+<div class="text-center bg-slate-50 p-1.5 rounded-xl border border-slate-100">
+<p class="text-[7px] text-slate-400 font-bold uppercase">4 ตัว</p>
+<p class="text-xs font-bold text-slate-800">70</p>
+</div>
+</div>
+</div>
+<!-- Malay -->
+<div class="bg-white p-4 rounded-2xl border border-slate-100">
+<div class="flex items-center justify-between mb-3">
+<div class="flex items-center gap-3">
+<div class="w-10 h-10 rounded-full overflow-hidden flex items-center justify-center bg-slate-50">
+<img alt="Malay" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuB33c5STgakvDofh3-kxKXLe3J-QOlZa3itSXTDnQl06_wgS1EWrDUVBTIvLwEAmOHD0TQzsJFS4kqLQPmACstv6UY44glP6FN448QkNjMfFR8-sdfe2ppjQ1ji03B8XL-QZ2u8uzUtCsoZcwC6NpDe-wnOtm0eS4VEZbic053VqykMAmyzyjQekExefvKsQW62q4VPpbjqyy1Xb6AKrlIr5Hpv_wpk9UbOQvvUYsmD3zPSsl4uszlGV8S9snygI4U7VCm3XGnnFA"/>
+</div>
+<div>
+<h4 class="font-bold text-slate-900 text-sm">หวยมาเลย์</h4>
+<p class="text-[9px] text-slate-400 font-medium">19/3/2569</p>
+</div>
+</div>
+</div>
+<div class="grid grid-cols-4 gap-2">
+<div class="text-center bg-slate-50 p-1.5 rounded-xl border border-slate-100">
+<p class="text-[7px] text-slate-400 font-bold uppercase">รางวัล</p>
+<p class="text-xs font-bold text-slate-800">7674</p>
+</div>
+<div class="text-center bg-slate-50 p-1.5 rounded-xl border border-slate-100">
+<p class="text-[7px] text-slate-400 font-bold uppercase">3 บน</p>
+<p class="text-xs font-bold text-slate-800">674</p>
+</div>
+<div class="text-center bg-primary/5 p-1.5 rounded-xl border border-primary/10">
+<p class="text-[7px] text-primary font-bold uppercase">2 ล่าง</p>
+<p class="text-xs font-bold text-primary">74</p>
+</div>
+<div class="text-center bg-slate-50 p-1.5 rounded-xl border border-slate-100">
+<p class="text-[7px] text-slate-400 font-bold uppercase">4 ตัว</p>
+<p class="text-xs font-bold text-slate-800">31</p>
+</div>
+</div>
+</div>
+<!-- Stock Results Header -->
+<div class="pt-4 pb-2">
+<h3 class="text-sm font-bold text-slate-600 flex items-center gap-2">
+<span class="w-1 h-4 bg-primary rounded-full"></span>
+                        ผลหุ้นรายวัน
+                    </h3>
+</div>
+<!-- Daily Stocks Grid -->
+<div class="grid grid-cols-1 gap-3">
+<!-- Dow Jones -->
+<div class="bg-white p-3 rounded-2xl border border-slate-100 flex items-center justify-between">
+<div class="flex items-center gap-3">
+<img alt="Dow Jones" class="w-8 h-8 rounded-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuB98R5Wh2M9dHu-k-kNTS5dm207d0QPHDvUV8A_n-PZEjOMcY2FxnvTk_nzv5qKlhvCtdRzcGqzBez3xzRw_MUW-Fv4-sD0jvgjAojRcNzTx_QFlw5YRJQKhWiWUw49biPjuEp2RMuOqhQwlOtIOHOffkpNmumRpT60JxRUvlCA_rgm1LsrequH4fdez3nEcp04WXJZcbJARY3V78-z-RSzkdIdussrdx9bH5vVpLKsf7to1kpgHBXhN4EYico-SY3FjDJufQJsWg"/>
+<div>
+<h4 class="font-bold text-slate-900 text-xs">หุ้นดาวน์โจนส์</h4>
+<p class="text-[8px] text-slate-400">5/4/2026</p>
+</div>
+</div>
+<div class="flex gap-4 text-right">
+<div>
+<p class="text-[7px] text-slate-400 font-bold uppercase">บน</p>
+<p class="text-xs font-bold text-slate-800">445</p>
+</div>
+<div>
+<p class="text-[7px] text-primary font-bold uppercase">ล่าง</p>
+<p class="text-xs font-bold text-primary">12</p>
+</div>
+</div>
+</div>
+<!-- Russia -->
+<div class="bg-white p-3 rounded-2xl border border-slate-100 flex items-center justify-between">
+<div class="flex items-center gap-3">
+<img alt="Russia" class="w-8 h-8 rounded-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBcvX1Zp2I0eckdXFbGE9kv1mf2-H-mlO9wkmPz8Ekmjvkx4ehSFK_gQdqMSRMl18eTPl2GFb3ecaG-b9n2a3RMyW85RB0ZhXlipRQtSG-MXte9GKXicrWXy2vZcuNzlxl2yL7BTE5M3mtYjfA0tx9LAmykA-XAP4GEGdv-CK4PI7ezhgqqO5ap_HEkUlJItqWXQup-vritEe5lNynh5lyh4bBZlysdF-y2_4sktY_KSaU7NMd0T-hvUugcxxrUjPkkxgvLGIFwuw"/>
+<div>
+<h4 class="font-bold text-slate-900 text-xs">หุ้นรัสเซีย</h4>
+<p class="text-[8px] text-slate-400">5/4/2026</p>
+</div>
+</div>
+<div class="flex gap-4 text-right">
+<div>
+<p class="text-[7px] text-slate-400 font-bold uppercase">บน</p>
+<p class="text-xs font-bold text-slate-800">456</p>
+</div>
+<div>
+<p class="text-[7px] text-primary font-bold uppercase">ล่าง</p>
+<p class="text-xs font-bold text-primary">13</p>
+</div>
+</div>
+</div>
+<!-- England -->
+<div class="bg-white p-3 rounded-2xl border border-slate-100 flex items-center justify-between">
+<div class="flex items-center gap-3">
+<img alt="England" class="w-8 h-8 rounded-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDhtIcRKEUNoJVfDbLq0ywJO5CZxLWlLgOJA4XHBQvAWcnS33oNq9-yKwSGJoHekhYfLX9U-H1lprroS18PujbhyK97ypLYsCixQTJ2FuRruQL7B0vyuAJslVDjIQP0UPhjpOBrIuvUDHdf52pSpuOTu6j6vyC_wr9RWU6-8RofXKX6Qmp8ppQaJYYq1BfV3MEAoSYH4O-G_xciSbhUEyKqH4aydrCWZAlvt3LwLDBir8K-OmLa8SUpR9ywjRQm0leIuu7BabJkXA"/>
+<div>
+<h4 class="font-bold text-slate-900 text-xs">หุ้นอังกฤษ</h4>
+<p class="text-[8px] text-slate-400">5/4/2026</p>
+</div>
+</div>
+<div class="flex gap-4 text-right">
+<div>
+<p class="text-[7px] text-slate-400 font-bold uppercase">บน</p>
+<p class="text-xs font-bold text-slate-800">245</p>
+</div>
+<div>
+<p class="text-[7px] text-primary font-bold uppercase">ล่าง</p>
+<p class="text-xs font-bold text-primary">14</p>
+</div>
+</div>
+</div>
+<!-- German -->
+<div class="bg-white p-3 rounded-2xl border border-slate-100 flex items-center justify-between">
+<div class="flex items-center gap-3">
+<img alt="German" class="w-8 h-8 rounded-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDCpymr5XrNDf5NTH0wsL5n31VozwdjecFTd1KhFsxrSVzkGfETCktCH9j_Rqrkma4nMvoJCUrmzFt99f2kU8oFh-j8bjWvt_L6dG-OFt5NfUgdmXIWpialIvwUcAuSl0nocdn6zwYs7ycCDjQcB3XdWg-9pRn9rdzeG2Q7TOAaicpXUqPoZvlaN3B6CP4L5Aj6qwnh3lqRZP6Up10_c5CwPYJ75Vn_DsvEyiFcsbZEMhXCAubveDrP7d5QV3_i-NcGrW89aVHmMQ"/>
+<div>
+<h4 class="font-bold text-slate-900 text-xs">หุ้นเยอรมัน</h4>
+<p class="text-[8px] text-slate-400">5/4/2026</p>
+</div>
+</div>
+<div class="flex gap-4 text-right">
+<div>
+<p class="text-[7px] text-slate-400 font-bold uppercase">บน</p>
+<p class="text-xs font-bold text-slate-800">458</p>
+</div>
+<div>
+<p class="text-[7px] text-primary font-bold uppercase">ล่าง</p>
+<p class="text-xs font-bold text-primary">15</p>
+</div>
+</div>
+</div>
+<!-- Korea -->
+<div class="bg-white p-3 rounded-2xl border border-slate-100 flex items-center justify-between">
+<div class="flex items-center gap-3">
+<img alt="Korea" class="w-8 h-8 rounded-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBu-vgSr5pLorCqfhucroUu1cgVfcVtbm4ZikdPFuT3XrDm6o0lpfmRPj0S3UI2PzfgHP9iYRwoEWKn_YlzcNHbiILbHM0gWBe7YmhXDM8W7-wGMnhI1r2kd-KGP9mI9GK4A8pHdLFDqyHOITDdrIPUKfwpJALgIQQgBvueq3xONHlRIEshSMHWVs48Z_ESZC5LuKfS_BgXakaAeMY9NYfg0Y-0a6Na5tP2EEp5C23GmA3r3VAImYOtjGdmkypTOnybSgYzSJdD0A"/>
+<div>
+<h4 class="font-bold text-slate-900 text-xs">หุ้นเกาหลี</h4>
+<p class="text-[8px] text-slate-400">5/4/2026</p>
+</div>
+</div>
+<div class="flex gap-4 text-right">
+<div>
+<p class="text-[7px] text-slate-400 font-bold uppercase">บน</p>
+<p class="text-xs font-bold text-slate-800">212</p>
+</div>
+<div>
+<p class="text-[7px] text-primary font-bold uppercase">ล่าง</p>
+<p class="text-xs font-bold text-primary">16</p>
+</div>
+</div>
+</div>
+<!-- Taiwan -->
+<div class="bg-white p-3 rounded-2xl border border-slate-100 flex items-center justify-between">
+<div class="flex items-center gap-3">
+<img alt="Taiwan" class="w-8 h-8 rounded-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDh4LwUq3xle18t3xAg5W9mK53vUqv-O6AQ6WU7_gamzSMXaGMxW2b2X1qKd-zdkdtqTW3QJivBZoHsgU7BoD8xHqL4dPDqye-gP3AwJcpqZraJvJP1XjPH6889pXEyboxI3gz8oh-FoQY45kSH5R1nOk2Z0Qlx0UUY_Eki77PdVCWVUtuBIAVpU7URxr1U2wlz3_K8rkY8FzKTH0fJL2KQl85hQrAEIvAKx2iroFzW_vgLGwat8ACpAcnqgqTU1Tqdd5AXTwMSjw"/>
+<div>
+<h4 class="font-bold text-slate-900 text-xs">หุ้นไต้หวัน</h4>
+<p class="text-[8px] text-slate-400">5/4/2026</p>
+</div>
+</div>
+<div class="flex gap-4 text-right">
+<div>
+<p class="text-[7px] text-slate-400 font-bold uppercase">บน</p>
+<p class="text-xs font-bold text-slate-800">854</p>
+</div>
+<div>
+<p class="text-[7px] text-primary font-bold uppercase">ล่าง</p>
+<p class="text-xs font-bold text-primary">12</p>
+</div>
+</div>
+</div>
+<!-- Singapore -->
+<div class="bg-white p-3 rounded-2xl border border-slate-100 flex items-center justify-between">
+<div class="flex items-center gap-3">
+<img alt="Singapore" class="w-8 h-8 rounded-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDu7SRe6dkzD2Jlp_trRkoPNpS2OBRIFRwPAP3RKOSP9A8ccDi4U2dy0Gvg4ZA8bWeS3eHfg67GUOby2HXUYnPqEAPQgoNiqOTazdNWeO36A1bCm6pH0BEtBjOzSNirKPThjgGxqFlnXsLVh-CxLd0lc00YTuCYCCAhXK_FRZuNTtWRu07uH_3CI7wUQKUMIyQG4qdDUo1OM6OCQ-J8LZn2INMuJ8LcZgux5ZP5irIz0oOqLQlxqVaXznDjGLj0DTepGNiZICORgw"/>
+<div>
+<h4 class="font-bold text-slate-900 text-xs">หุ้นสิงคโปร์</h4>
+<p class="text-[8px] text-slate-400">5/4/2026</p>
+</div>
+</div>
+<div class="flex gap-4 text-right">
+<div>
+<p class="text-[7px] text-slate-400 font-bold uppercase">บน</p>
+<p class="text-xs font-bold text-slate-800">412</p>
+</div>
+<div>
+<p class="text-[7px] text-primary font-bold uppercase">ล่าง</p>
+<p class="text-xs font-bold text-primary">14</p>
+</div>
+</div>
+</div>
+<!-- India -->
+<div class="bg-white p-3 rounded-2xl border border-slate-100 flex items-center justify-between">
+<div class="flex items-center gap-3">
+<img alt="India" class="w-8 h-8 rounded-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuA2tAu7Xn0KH1q52mmkjMC2uFKQ-a4kJvwWJdAolgCKoAEIfj4KpNwl3MhiZ7R0ZnIkkSwcPRyFsVNDV0ahR61Wxwddywm9dOqq-Of9yOQ759jvkf9Kuy1S-L8jTn-XnJ8OMlbJJMK2Gs2zPjW5wcREuYckO7Zal5P3zL-0XBwzNBdH7fJhr3Ej58q13UgWsx4OrtH5gUCUi0plsLmNH3o5uQ_ETCtqSbVmSLiUu4aJH5VLVhlU_Ad2IdWgalS6e_WY-Jyabrnl2Q"/>
+<div>
+<h4 class="font-bold text-slate-900 text-xs">หุ้นอินเดีย</h4>
+<p class="text-[8px] text-slate-400">5/4/2026</p>
+</div>
+</div>
+<div class="flex gap-4 text-right">
+<div>
+<p class="text-[7px] text-slate-400 font-bold uppercase">บน</p>
+<p class="text-xs font-bold text-slate-800">355</p>
+</div>
+<div>
+<p class="text-[7px] text-primary font-bold uppercase">ล่าง</p>
+<p class="text-xs font-bold text-primary">15</p>
+</div>
+</div>
+</div>
+<!-- Egypt -->
+<div class="bg-white p-3 rounded-2xl border border-slate-100 flex items-center justify-between">
+<div class="flex items-center gap-3">
+<img alt="Egypt" class="w-8 h-8 rounded-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBkDQoGlG7p0qNocHupxNODUlKEMvVylny8scu8QJF8oYST0sIYdRTj1uqKodFzdFuP5Qd-DX2xPW9KdpNYux8uLcy8_duETImEPHyaSryNgG4Vl0ysrTKTcTPgcqsTyJUw_giZ6ZoRB4MuGQRZKW_eI5FCk_XWmTXp3iScprIlc-47DWJpSuKPtVJacJRaF1qE4hrMD5h-t9X3DL6T9wQnXbeNnd8z2gFMxAweGR08WJCPi6m67dVGnVq59qgvvV0VL9XlS9l_gw"/>
+<div>
+<h4 class="font-bold text-slate-900 text-xs">หุ้นอียิปต์</h4>
+<p class="text-[8px] text-slate-400">5/4/2026</p>
+</div>
+</div>
+<div class="flex gap-4 text-right">
+<div>
+<p class="text-[7px] text-slate-400 font-bold uppercase">บน</p>
+<p class="text-xs font-bold text-slate-800">116</p>
+</div>
+<div>
+<p class="text-[7px] text-primary font-bold uppercase">ล่าง</p>
+<p class="text-xs font-bold text-primary">15</p>
+</div>
+</div>
+</div>
+<!-- Nikkei Morning -->
+<div class="bg-white p-3 rounded-2xl border border-slate-100 flex items-center justify-between">
+<div class="flex items-center gap-3">
+<img alt="Nikkei Morning" class="w-8 h-8 rounded-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCQ2QQYFAPvjz9qjalAS00Fes1c4xqyijUyWJy_dqeRtX9PCOvFweVb4dgzZpcPkHSp5GlsndFNlKvKe1R8efB6YxCyTIAFnoam4N7Hg_Up3y0lZSPe1KPpDa8GFnMmBHY9P8qo0EUu0tIZLUdHR2gMaNrZdLZLi4HGPE0tG9Cx9CNL3QW0Km5_AcoANcuTZ6paJJ2xSKHbBBECnFutbjO1WTrGm8AZhw-F5S_eDyh4t6zEYkGBmxXz07WEjwY9tJHWt_SGbf0SaQ"/>
+<div>
+<h4 class="font-bold text-slate-900 text-xs">หุ้นนิเคอิเช้า</h4>
+<p class="text-[8px] text-slate-400">5/4/2026</p>
+</div>
+</div>
+<div class="flex gap-4 text-right">
+<div>
+<p class="text-[7px] text-slate-400 font-bold uppercase">บน</p>
+<p class="text-xs font-bold text-slate-800">156</p>
+</div>
+<div>
+<p class="text-[7px] text-primary font-bold uppercase">ล่าง</p>
+<p class="text-xs font-bold text-primary">12</p>
+</div>
+</div>
+</div>
+<!-- Nikkei Afternoon -->
+<div class="bg-white p-3 rounded-2xl border border-slate-100 flex items-center justify-between">
+<div class="flex items-center gap-3">
+<img alt="Nikkei Afternoon" class="w-8 h-8 rounded-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBwGGS8Y4nfFDgbTFy7rHzTm1AwqLH-z4xvK4wBwCOLxGMm0ssb4L7W9gfE7ZU1RDT9fx8YRuUlUX0hrUGgg0N-CLb96d7TlWJdhTDUKXvHQaoLLTzwXLY66fdv95Kcf8PK_BrX59ZxlZ7XWsCT5eJHk8HFSq1SQQ4LYbGgKROTA_Xki6SHzsHmBmLAJiEihx4YqKtL-P8s3dgnJ9HOCMoiYyYWw6BCnFRzJtk6vLO7DIC9sN7vfKn3vauB5KRgqNp5Ks1_F1QUqw"/>
+<div>
+<h4 class="font-bold text-slate-900 text-xs">หุ้นนิเคอิบ่าย</h4>
+<p class="text-[8px] text-slate-400">5/4/2026</p>
+</div>
+</div>
+<div class="flex gap-4 text-right">
+<div>
+<p class="text-[7px] text-slate-400 font-bold uppercase">บน</p>
+<p class="text-xs font-bold text-slate-800">215</p>
+</div>
+<div>
+<p class="text-[7px] text-primary font-bold uppercase">ล่าง</p>
+<p class="text-xs font-bold text-primary">85</p>
+</div>
+</div>
+</div>
+<!-- China Morning -->
+<div class="bg-white p-3 rounded-2xl border border-slate-100 flex items-center justify-between">
+<div class="flex items-center gap-3">
+<img alt="China Morning" class="w-8 h-8 rounded-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCN1BnrFfNMoLQna9au7fNcKP1rU6h7pD-KVgaKKHU3afMW1BvfZO5wGTh5Uddam6AWyqz3IWZIEG7cwx99al410dsBSMLTy-bL7bDU7hpWhkc-uuShkEhG4ODJlaKniK3QAORlfdieakZ4uK8-JyPTDwcYWnWAchZO5ScnwtxeUi8xwL1NVmaYBtCJwdF9KpqkXduuCENME-DtGu9fm-HtAC5zMyWB8QTXm4huc3FE4XaSni8xY0KjpJT73HRX9BcWQ9BC5EKaDA"/>
+<div>
+<h4 class="font-bold text-slate-900 text-xs">หุ้นจีนเช้า</h4>
+<p class="text-[8px] text-slate-400">5/4/2026</p>
+</div>
+</div>
+<div class="flex gap-4 text-right">
+<div>
+<p class="text-[7px] text-slate-400 font-bold uppercase">บน</p>
+<p class="text-xs font-bold text-slate-800">512</p>
+</div>
+<div>
+<p class="text-[7px] text-primary font-bold uppercase">ล่าง</p>
+<p class="text-xs font-bold text-primary">54</p>
+</div>
+</div>
+</div>
+<!-- China Afternoon -->
+<div class="bg-white p-3 rounded-2xl border border-slate-100 flex items-center justify-between">
+<div class="flex items-center gap-3">
+<img alt="China Afternoon" class="w-8 h-8 rounded-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAN9umvo38UB_QXZjbKFOfdvvxXeWkoIv5cpTDhRE_iwpye3bQBBllL1ZSQO2-kxK8suV_qEyJS1afOxDzxclDVSQ4VHvl9TtKgrAttmi3Pmx7iTkT_k8rpOs-jkZ_H_qc_I7vDHtk2zvFy75w83nLXDR3pgt-Jj7HP-J3A4_cTsLxz5Hew4flpVqVk-eJJl0A43CrGwLIKS92UJwR1E3lOtpIgHw2go58XewD_L5irSIs1wtO0l0JzqCDa_-19ncewaUhDzp27iQ"/>
+<div>
+<h4 class="font-bold text-slate-900 text-xs">หุ้นจีนบ่าย</h4>
+<p class="text-[8px] text-slate-400">5/4/2026</p>
+</div>
+</div>
+<div class="flex gap-4 text-right">
+<div>
+<p class="text-[7px] text-slate-400 font-bold uppercase">บน</p>
+<p class="text-xs font-bold text-slate-800">265</p>
+</div>
+<div>
+<p class="text-[7px] text-primary font-bold uppercase">ล่าง</p>
+<p class="text-xs font-bold text-primary">74</p>
+</div>
+</div>
+</div>
+<!-- Hang Seng Morning -->
+<div class="bg-white p-3 rounded-2xl border border-slate-100 flex items-center justify-between">
+<div class="flex items-center gap-3">
+<img alt="Hang Seng Morning" class="w-8 h-8 rounded-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAHOtsssZXHtlrnHhEp4kFZiDQcyW-boL77CJmIIFEunOF6XIw8UqRieLLI9LbX7BiuBGkpylbS9KLALKtrkfHedaoOPWrkC-IDS32EshMhmGWfmO0guTjb-kBQKHHY5-Xkw5Xd-a9MNHW30ce9tG6q0KvYuLYLSBZ-bOV6OyHO27EB92m95FZK-zUPii8iGsMsA14VBUe7VQHVu6wZBeJTH2gE5M7vyUNrX1vz--JdTAE3gPs6jnpPPEPO4Yhb_PM0pTlz9GJtkw"/>
+<div>
+<h4 class="font-bold text-slate-900 text-xs">หุ้นฮั่งเส็งเช้า</h4>
+<p class="text-[8px] text-slate-400">5/4/2026</p>
+</div>
+</div>
+<div class="flex gap-4 text-right">
+<div>
+<p class="text-[7px] text-slate-400 font-bold uppercase">บน</p>
+<p class="text-xs font-bold text-slate-800">125</p>
+</div>
+<div>
+<p class="text-[7px] text-primary font-bold uppercase">ล่าง</p>
+<p class="text-xs font-bold text-primary">02</p>
+</div>
+</div>
+</div>
+<!-- Hang Seng Afternoon -->
+<div class="bg-white p-3 rounded-2xl border border-slate-100 flex items-center justify-between">
+<div class="flex items-center gap-3">
+<img alt="Hang Seng Afternoon" class="w-8 h-8 rounded-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAeazHwjkkv97z2ni32XAKmD6i6iNZfmhQjyjBMT_MzS3SmuryM2TAFLFYf534g34_osx77oeaHJFgIsiDpk1TvjA6gJgLh0Iz0bE7hF7vmtCasEyZyTAh5rosgBdaUzfHFhXgrprnzVtE9kEM3ucbkZ239sSjBOAgkB_dwTCnHUyGbhO67FFS3ALLQd0UuiNnrKWRVTu4HqHhA4mz67hdngJoIBwhZLJe8p5x3G8rU51SFTt1zh6iWO9T-8DJgKU8kTZhbafuwnQ"/>
+<div>
+<h4 class="font-bold text-slate-900 text-xs">หุ้นฮั่งเส็งบ่าย</h4>
+<p class="text-[8px] text-slate-400">5/4/2026</p>
+</div>
+</div>
+<div class="flex gap-4 text-right">
+<div>
+<p class="text-[7px] text-slate-400 font-bold uppercase">บน</p>
+<p class="text-xs font-bold text-slate-800">999</p>
+</div>
+<div>
+<p class="text-[7px] text-primary font-bold uppercase">ล่าง</p>
+<p class="text-xs font-bold text-primary">01</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+</main>
+<nav class="fixed bottom-0 left-0 right-0 bg-white/95 backdrop-blur-xl border-t border-slate-100 px-6 pb-8 pt-4 flex items-center justify-between z-50">
+<a class="flex flex-col items-center gap-1 group" href="#">
+<span class="material-symbols-outlined text-slate-400 group-hover:text-primary transition-colors">home</span>
+<span class="text-[10px] font-bold text-slate-400 group-hover:text-primary">หน้าหลัก</span>
+</a>
+<a class="flex flex-col items-center gap-1 group nav-active" href="#">
+<span class="material-symbols-outlined text-primary">emoji_events</span>
+<span class="text-[10px] font-bold text-primary">ผลรางวัล</span>
+</a>
+<div class="relative -top-10">
+<button class="w-16 h-16 bg-primary rounded-full flex items-center justify-center text-white border-[6px] border-white">
+<span class="material-symbols-outlined text-3xl" style="font-variation-settings: 'FILL' 1;">confirmation_number</span>
+</button>
+<span class="absolute -bottom-8 left-1/2 -translate-x-1/2 text-[10px] font-bold text-slate-400 w-max">ซื้อสลาก</span>
+</div>
+<a class="flex flex-col items-center gap-1 group" href="#">
+<span class="material-symbols-outlined text-slate-400 group-hover:text-primary transition-colors">account_balance_wallet</span>
+<span class="text-[10px] font-bold text-slate-400 group-hover:text-primary">กระเป๋าเงิน</span>
+</a>
+<a class="flex flex-col items-center gap-1 group" href="#">
+<span class="material-symbols-outlined text-slate-400 group-hover:text-primary transition-colors">person</span>
+<span class="text-[10px] font-bold text-slate-400 group-hover:text-primary">โปรไฟล์</span>
+</a>
+</nav>
+</body></html>

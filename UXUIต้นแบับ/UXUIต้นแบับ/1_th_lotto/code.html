@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+
+<html class="light" lang="th"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>TH LOTTO - สมัครสมาชิก</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Prompt:wght@300;400;500;600;700;800&amp;family=Manrope:wght@300;400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#008a3e", // Emerald green from logo
+                        "gold": "#d4af37",
+                        "background-light": "#ffffff",
+                    },
+                    fontFamily: {
+                        "display": ["Prompt", "sans-serif"],
+                        "sans": ["Prompt", "sans-serif"]
+                    },
+                    borderRadius: {
+                        "DEFAULT": "9999px",
+                        "lg": "9999px",
+                        "xl": "9999px",
+                        "2xl": "9999px",
+                        "full": "9999px"
+                    },
+                },
+            },
+        }
+    </script>
+<style type="text/tailwindcss">
+        body {
+            font-family: 'Prompt', sans-serif;
+            -webkit-tap-highlight-color: transparent;
+            min-height: max(884px, 100dvh);
+        }
+        .btn-brand {
+            background: #008a3e;
+        }
+        /* Remove shadows as requested */
+        * {
+            box-shadow: none !important;
+        }
+    </style>
+</head>
+<body class="bg-white min-h-screen font-display">
+<div class="relative flex h-full min-h-screen w-full max-w-[430px] mx-auto flex-col bg-white overflow-x-hidden">
+<!-- Header with Logo -->
+<div class="flex items-center px-6 pt-8 pb-4 justify-between bg-white sticky top-0 z-50">
+<button aria-label="Go back" class="text-slate-900 flex size-10 shrink-0 items-center justify-center rounded-full bg-slate-100">
+<span class="material-symbols-outlined">arrow_back_ios_new</span>
+</button>
+<div class="flex flex-col items-center gap-1">
+<img alt="TH LOTTO" class="w-10 h-10 object-contain" src="https://lh3.googleusercontent.com/aida/ADBb0ui4BEkG0-o98wv_V1wfVTlQyfZRfpRlJBrUXuZrEe2H3idRzJmk2FmFCgQHNo7jbY9WFwakd3qCyt9EYMsNGEiZWuCrI3QFhsZM-mcf8MN77nk8cvVG2TPTnTQ7LCnfXQgR-x3Whq67WrxizoUbdiMxFRfhVVk8rZXIdBwuU4QjI0QTKUiafZ50uXfQO7sjk_T9lpi_isozGR9By6DXlTx-PKP5q_Yv7Ljjk5y7KcvlrzRqQb-sWog5zhv5pv9waqg3Ur-FJY70"/>
+<h1 class="text-slate-900 text-lg font-bold leading-tight tracking-tight">TH LOTTO</h1>
+<span class="text-primary text-[10px] font-extrabold tracking-[0.2em] uppercase">การลงทะเบียน</span>
+</div>
+<div class="size-10"></div>
+</div>
+<div class="flex flex-col gap-3 px-8 py-6">
+<div class="flex justify-between items-end mb-1">
+<div>
+<p class="text-slate-900 text-xl font-extrabold leading-none">ข้อมูลส่วนตัว</p>
+<p class="text-slate-500 text-xs font-medium mt-1">ขั้นตอนที่ 1 จาก 2</p>
+</div>
+<p class="text-primary text-sm font-bold bg-primary/10 px-4 py-1.5 rounded-full leading-normal">เสร็จสิ้น 50%</p>
+</div>
+<div class="relative h-2 w-full rounded-full bg-slate-100 overflow-hidden">
+<div class="absolute top-0 left-0 h-full rounded-full bg-primary transition-all duration-500" style="width: 50%;"></div>
+</div>
+</div>
+<div class="flex-1 px-6 pb-12">
+<div class="bg-white rounded-[2.5rem] p-8 border border-slate-100">
+<h2 class="text-slate-900 text-2xl font-extrabold mb-8">สร้างบัญชีของคุณ</h2>
+<form class="space-y-6">
+<div class="flex flex-col gap-2">
+<label class="text-slate-700 text-sm font-bold ml-4">หมายเลขโทรศัพท์</label>
+<div class="relative group">
+<div class="absolute inset-y-0 left-0 flex items-center pl-6 text-slate-400">
+<span class="material-symbols-outlined text-xl">phone_iphone</span>
+</div>
+<input class="flex w-full rounded-full border-slate-200 bg-slate-50/50 py-4 pl-14 pr-6 text-slate-900 placeholder:text-slate-400 focus:border-primary focus:ring-2 focus:ring-primary/20 transition-all outline-none" placeholder="08X-XXX-XXXX" type="tel"/>
+</div>
+</div>
+<div class="flex flex-col gap-2">
+<label class="text-slate-700 text-sm font-bold ml-4">ชื่อ-นามสกุล</label>
+<div class="relative group">
+<div class="absolute inset-y-0 left-0 flex items-center pl-6 text-slate-400">
+<span class="material-symbols-outlined text-xl">person</span>
+</div>
+<input class="flex w-full rounded-full border-slate-200 bg-slate-50/50 py-4 pl-14 pr-6 text-slate-900 placeholder:text-slate-400 focus:border-primary focus:ring-2 focus:ring-primary/20 transition-all outline-none" placeholder="สมชาย มุ่งมั่น" type="text"/>
+</div>
+</div>
+<div class="grid grid-cols-2 gap-4">
+<div class="flex flex-col gap-2">
+<label class="text-slate-700 text-sm font-bold ml-4">ตั้งรหัส PIN</label>
+<input class="flex w-full rounded-full border-slate-200 bg-slate-50/50 py-4 text-center text-xl font-bold tracking-[0.5em] text-slate-900 placeholder:text-slate-300 focus:border-primary focus:ring-2 focus:ring-primary/20 transition-all outline-none" inputmode="numeric" maxlength="4" placeholder="****" type="password"/>
+</div>
+<div class="flex flex-col gap-2">
+<label class="text-slate-700 text-sm font-bold ml-4">ยืนยันรหัส PIN</label>
+<input class="flex w-full rounded-full border-slate-200 bg-slate-50/50 py-4 text-center text-xl font-bold tracking-[0.5em] text-slate-900 placeholder:text-slate-300 focus:border-primary focus:ring-2 focus:ring-primary/20 transition-all outline-none" inputmode="numeric" maxlength="4" placeholder="****" type="password"/>
+</div>
+</div>
+<div class="flex flex-col gap-2">
+<div class="flex justify-between px-4">
+<label class="text-slate-700 text-sm font-bold">รหัสแนะนำ</label>
+<span class="text-slate-400 text-xs italic font-medium">ไม่บังคับ</span>
+</div>
+<div class="relative group">
+<div class="absolute inset-y-0 left-0 flex items-center pl-6 text-slate-400">
+<span class="material-symbols-outlined text-xl">redeem</span>
+</div>
+<input class="flex w-full rounded-full border-slate-200 bg-slate-50/50 py-4 pl-14 pr-6 text-slate-900 placeholder:text-slate-400 focus:border-primary focus:ring-2 focus:ring-primary/20 transition-all outline-none" placeholder="เช่น: PREMIUM100" type="text"/>
+</div>
+</div>
+</form>
+<div class="mt-12 space-y-6">
+<button class="w-full flex items-center justify-center gap-3 py-4 btn-brand text-white font-extrabold text-lg rounded-full active:scale-[0.98] transition-all border-b-4 border-emerald-900">
+<span>ถัดไป: ข้อมูลธนาคาร</span>
+<span class="material-symbols-outlined font-bold">arrow_forward</span>
+</button>
+<p class="text-center text-slate-400 text-[10px] px-4 leading-relaxed">
+                        เมื่อคลิกถัดไป แสดงว่าคุณยอมรับ <a class="text-primary underline font-bold" href="#">ข้อกำหนดการให้บริการ</a> และ <a class="text-primary underline font-bold" href="#">นโยบายความเป็นส่วนตัว</a> ของเรา
+                    </p>
+</div>
+</div>
+</div>
+<!-- Home Indicator Area -->
+<div class="flex justify-center pb-4 pt-4">
+<div class="w-32 h-1.5 bg-slate-100 rounded-full"></div>
+</div>
+</div>
+</body></html>

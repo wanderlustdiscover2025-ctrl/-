@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+
+<html class="light" lang="th"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&amp;family=Prompt:wght@300;400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#098b02",
+                        "primary-dark": "#076d02",
+                        "background-light": "#fcfdfc",
+                        "background-dark": "#0a1a0a",
+                        "gold": "#d4af37",
+                        "success": "#10b981"
+                    },
+                    fontFamily: {
+                        "display": ["Manrope", "Prompt", "sans-serif"],
+                        "sans": ["Manrope", "Prompt", "sans-serif"]
+                    },
+                    borderRadius: {
+                        "DEFAULT": "9999px",
+                        "lg": "9999px",
+                        "xl": "9999px",
+                        "2xl": "2.5rem",
+                        "full": "9999px"
+                    },
+                },
+            },
+        }
+    </script>
+<style>
+        body {
+            font-family: 'Manrope', 'Prompt', sans-serif;
+        }
+    </style>
+</head>
+<body class="bg-background-light dark:bg-background-dark text-slate-900 dark:text-slate-100 min-h-screen">
+<div class="relative flex h-auto min-h-screen w-full flex-col overflow-x-hidden">
+<!-- Header -->
+<div class="flex items-center bg-white dark:bg-slate-900/80 backdrop-blur-md p-4 border-b border-slate-100 dark:border-slate-800 sticky top-0 z-20">
+<div class="text-slate-900 dark:text-slate-100 flex size-10 shrink-0 items-center justify-center">
+<span class="material-symbols-outlined">arrow_back</span>
+</div>
+<h2 class="text-slate-900 dark:text-slate-100 text-lg font-extrabold leading-tight flex-1 text-center font-display">ระบบแนะนำเพื่อน</h2>
+<div class="flex w-10 items-center justify-end">
+<button class="flex items-center justify-center rounded-full h-10 w-10 bg-transparent text-slate-900 dark:text-slate-100">
+<span class="material-symbols-outlined">info</span>
+</button>
+</div>
+</div>
+<!-- Hero Section / Summary Card -->
+<div class="p-5">
+<div class="relative overflow-hidden flex flex-col gap-4 rounded-[2rem] p-8 bg-gradient-to-br from-primary to-primary-dark shadow-2xl shadow-primary/20 text-white">
+<div class="absolute top-0 right-0 p-4 opacity-10">
+<span class="material-symbols-outlined text-[120px] rotate-12">account_balance_wallet</span>
+</div>
+<div class="relative z-10">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-gold text-lg" style="font-variation-settings: 'FILL' 1">stars</span>
+<p class="text-emerald-100 text-xs font-bold leading-normal uppercase tracking-widest">รายได้สะสมทั้งหมด</p>
+</div>
+<div class="flex items-baseline gap-2 mt-2">
+<p class="text-white tracking-tight text-4xl font-extrabold leading-tight">฿12,500.00</p>
+<p class="bg-white/20 backdrop-blur-sm px-3 py-1 rounded-full text-xs font-bold text-white flex items-center gap-1">
+<span class="material-symbols-outlined text-[14px]">trending_up</span> +5.2%
+                        </p>
+</div>
+<div class="mt-8 flex gap-3">
+<button class="flex-1 flex items-center justify-center gap-2 rounded-full bg-white text-primary h-14 font-extrabold shadow-lg active:scale-95 transition-all">
+<span class="material-symbols-outlined">payments</span>
+<span>โอนเข้ากระเป๋า</span>
+</button>
+</div>
+</div>
+</div>
+</div>
+<!-- Referral Link Section -->
+<div class="px-5 pb-5">
+<div class="flex flex-col gap-4 rounded-[2rem] border border-slate-100 dark:border-slate-800 bg-white dark:bg-slate-900 p-6 shadow-xl shadow-slate-200/50 dark:shadow-none">
+<div class="flex items-center gap-4">
+<div class="bg-gold/10 p-3 rounded-full text-gold">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1">link</span>
+</div>
+<div>
+<p class="text-slate-900 dark:text-slate-100 text-base font-extrabold leading-tight">ลิงก์แนะนำเพื่อนของคุณ</p>
+<p class="text-slate-500 dark:text-slate-400 text-sm font-medium">แชร์เพื่อรับค่าคอมมิชชั่นสูงถึง <span class="text-primary font-bold">8%</span></p>
+</div>
+</div>
+<div class="flex items-center justify-between bg-emerald-50/50 dark:bg-emerald-950/20 p-2 pl-5 rounded-full border border-emerald-100 dark:border-emerald-900/50 group">
+<p class="text-primary font-bold text-sm truncate mr-2">th-lotto.com/ref/THP8899</p>
+<button class="flex items-center justify-center gap-2 px-6 py-2.5 bg-primary text-white rounded-full text-sm font-bold shadow-md hover:bg-primary-dark transition-colors shrink-0">
+<span class="material-symbols-outlined text-sm">content_copy</span>
+<span>คัดลอก</span>
+</button>
+</div>
+</div>
+</div>
+<!-- Network Activity Section -->
+<div class="px-5 pb-24">
+<div class="flex items-center justify-between mb-5 px-1">
+<h3 class="text-slate-900 dark:text-slate-100 font-extrabold text-xl">กิจกรรมล่าสุด</h3>
+<button class="text-primary text-sm font-bold flex items-center gap-1 bg-primary/5 px-4 py-1.5 rounded-full">
+                    ดูทั้งหมด
+                    <span class="material-symbols-outlined text-xs">chevron_right</span>
+</button>
+</div>
+<div class="flex flex-col gap-4">
+<!-- Activity Item 1 -->
+<div class="flex items-center gap-4 bg-white dark:bg-slate-900 p-4 rounded-[1.5rem] border border-slate-100 dark:border-slate-800 shadow-sm">
+<div class="size-12 rounded-full bg-slate-50 dark:bg-slate-800 flex items-center justify-center text-slate-400">
+<span class="material-symbols-outlined">person_add</span>
+</div>
+<div class="flex-1">
+<p class="text-slate-900 dark:text-slate-100 font-bold text-[15px]">คุณสมชาย (User99x)</p>
+<p class="text-slate-400 dark:text-slate-500 text-xs font-medium">สมัครสมาชิกใหม่ • 2 ชม. ที่แล้ว</p>
+</div>
+<div class="text-right">
+<p class="text-primary font-extrabold text-sm">+฿0.00</p>
+</div>
+</div>
+<!-- Activity Item 2 -->
+<div class="flex items-center gap-4 bg-white dark:bg-slate-900 p-4 rounded-[1.5rem] border border-slate-100 dark:border-slate-800 shadow-sm">
+<div class="size-12 rounded-full bg-gold/10 flex items-center justify-center text-gold">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1">confirmation_number</span>
+</div>
+<div class="flex-1">
+<p class="text-slate-900 dark:text-slate-100 font-bold text-[15px]">คอมมิชชั่นหวยลาว</p>
+<p class="text-slate-400 dark:text-slate-500 text-xs font-medium">ทำรายการ • 5 ชม. ที่แล้ว</p>
+</div>
+<div class="text-right">
+<p class="text-primary font-extrabold text-sm">+฿145.50</p>
+</div>
+</div>
+<!-- Activity Item 3 -->
+<div class="flex items-center gap-4 bg-white dark:bg-slate-900 p-4 rounded-[1.5rem] border border-slate-100 dark:border-slate-800 shadow-sm">
+<div class="size-12 rounded-full bg-gold/10 flex items-center justify-center text-gold">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1">confirmation_number</span>
+</div>
+<div class="flex-1">
+<p class="text-slate-900 dark:text-slate-100 font-bold text-[15px]">คอมมิชชั่นหวยรัฐบาล</p>
+<p class="text-slate-400 dark:text-slate-500 text-xs font-medium">ทำรายการ • วันนี้ 10:30 น.</p>
+</div>
+<div class="text-right">
+<p class="text-primary font-extrabold text-sm">+฿520.00</p>
+</div>
+</div>
+<!-- Activity Item 4 -->
+<div class="flex items-center gap-4 bg-white dark:bg-slate-900 p-4 rounded-[1.5rem] border border-slate-100 dark:border-slate-800 shadow-sm opacity-60">
+<div class="size-12 rounded-full bg-slate-50 dark:bg-slate-800 flex items-center justify-center text-slate-400">
+<span class="material-symbols-outlined">person_add</span>
+</div>
+<div class="flex-1">
+<p class="text-slate-900 dark:text-slate-100 font-bold text-[15px]">คุณมะลิ (ThaiLotto8)</p>
+<p class="text-slate-400 dark:text-slate-500 text-xs font-medium">สมัครสมาชิกใหม่ • เมื่อวานนี้</p>
+</div>
+<div class="text-right">
+<p class="text-primary font-extrabold text-sm">+฿0.00</p>
+</div>
+</div>
+</div>
+</div>
+<!-- Bottom Navigation -->
+<div class="fixed bottom-0 left-0 right-0 flex border-t border-slate-100 dark:border-slate-800 bg-white/95 dark:bg-slate-900/95 backdrop-blur-lg px-4 pb-6 pt-3 safe-area-inset-bottom z-30">
+<a class="flex flex-1 flex-col items-center justify-center gap-1 text-slate-400 dark:text-slate-500 transition-colors" href="#">
+<span class="material-symbols-outlined text-[24px]">home</span>
+<p class="text-[10px] font-bold">หน้าหลัก</p>
+</a>
+<a class="flex flex-1 flex-col items-center justify-center gap-1 text-slate-400 dark:text-slate-500 transition-colors" href="#">
+<span class="material-symbols-outlined text-[24px]">confirmation_number</span>
+<p class="text-[10px] font-bold">แทงหวย</p>
+</a>
+<a class="flex flex-1 flex-col items-center justify-center gap-1 text-primary relative" href="#">
+<div class="absolute -top-1 w-10 h-1 bg-primary rounded-full"></div>
+<span class="material-symbols-outlined text-[26px]" style="font-variation-settings: 'FILL' 1">group</span>
+<p class="text-[10px] font-bold">แนะนำเพื่อน</p>
+</a>
+<a class="flex flex-1 flex-col items-center justify-center gap-1 text-slate-400 dark:text-slate-500 transition-colors" href="#">
+<span class="material-symbols-outlined text-[24px]">account_circle</span>
+<p class="text-[10px] font-bold">โปรไฟล์</p>
+</a>
+</div>
+</div>
+</body></html>

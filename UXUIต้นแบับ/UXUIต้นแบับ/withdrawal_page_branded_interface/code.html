@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+
+<html lang="th"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Premium Withdrawal - TH-LOTTO</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&amp;family=Prompt:wght@300;400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#1a7e2a",
+                        "detail": "rgb(194, 194, 194)",
+                        "background-light": "#ffffff",
+                    },
+                    fontFamily: {
+                        "display": ["Manrope", "Prompt", "sans-serif"]
+                    },
+                    borderRadius: {
+                        "DEFAULT": "1rem",
+                        "lg": "2rem",
+                        "xl": "3rem",
+                        "full": "9999px"
+                    },
+                },
+            },
+        }
+    </script>
+<style>
+        body {
+            font-family: 'Prompt', 'Manrope', sans-serif;
+            -webkit-tap-highlight-color: transparent;
+            background-color: #ffffff;
+        }
+        .emerald-gradient {
+            background: linear-gradient(135deg, #1a7e2a 0%, #156321 100%);
+        }
+        input::-webkit-outer-spin-button,
+        input::-webkit-inner-spin-button {
+            -webkit-appearance: none;
+            margin: 0;
+        }
+    </style>
+<style>
+        body {
+            min-height: max(884px, 100dvh);
+        }
+    </style>
+</head>
+<body class="bg-background-light text-slate-900 min-h-screen flex flex-col">
+<!-- Header Section -->
+<header class="sticky top-0 z-50 bg-white/80 backdrop-blur-md px-6 py-4 flex items-center justify-between">
+<button class="flex items-center justify-center size-10 rounded-full bg-slate-50 text-primary transition-transform active:scale-95">
+<span class="material-symbols-outlined font-bold">arrow_back_ios_new</span>
+</button>
+<h1 class="text-xl font-bold tracking-tight text-slate-900">ถอนเงิน</h1>
+<div class="size-10"></div> <!-- Spacer for symmetry -->
+</header>
+<main class="flex-1 px-6 pb-32 max-w-md mx-auto w-full">
+<!-- Premium Status Badge -->
+<div class="mt-4 mb-6 flex justify-center">
+<div class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full border border-primary/20 bg-primary/5">
+<span class="material-symbols-outlined text-primary text-sm font-bold">verified</span>
+<span class="text-primary text-xs font-bold uppercase tracking-widest">TH-LOTTO Premium</span>
+</div>
+</div>
+<!-- Balance Card -->
+<section class="mb-8">
+<div class="relative overflow-hidden bg-white rounded-xl p-8 text-center border border-slate-100">
+<div class="absolute top-0 right-0 p-4 opacity-5">
+<span class="material-symbols-outlined text-8xl">account_balance_wallet</span>
+</div>
+<p class="text-[rgb(194,194,194)] text-sm font-medium mb-2">ยอดเงินที่ถอนได้</p>
+<div class="flex items-baseline justify-center gap-2">
+<span class="text-2xl font-bold text-primary">฿</span>
+<h2 class="text-5xl font-extrabold tracking-tight text-primary font-display">50,000.00</h2>
+</div>
+</div>
+</section>
+<!-- Bank Details Section -->
+<section class="mb-8">
+<h3 class="text-sm font-bold text-[rgb(194,194,194)] uppercase tracking-widest px-2 mb-4">บัญชีรับเงินของคุณ</h3>
+<div class="flex items-center gap-4 bg-white p-4 rounded-xl border border-slate-100 transition-all active:scale-[0.98]">
+<div class="size-14 rounded-full bg-purple-100 flex items-center justify-center shrink-0 overflow-hidden border-2 border-purple-50">
+<!-- SCB Logo Representation -->
+<div class="bg-[#4e2e7f] w-full h-full flex items-center justify-center text-white font-bold text-xl" data-alt="SCB Thailand Bank Logo Purple Circle">SCB</div>
+</div>
+<div class="flex-1">
+<p class="text-slate-900 font-bold text-lg">ไทยพาณิชย์ (SCB)</p>
+<p class="text-[rgb(194,194,194)] font-medium tracking-widest">XXX-X-XX123</p>
+</div>
+<div class="text-primary p-2">
+<span class="material-symbols-outlined font-bold">check_circle</span>
+</div>
+</div>
+</section>
+<!-- Amount Entry Section -->
+<section class="mb-6">
+<div class="flex flex-col items-center text-center">
+<label class="text-slate-900 font-bold text-lg mb-4" for="withdraw-amount">ระบุจำนวนเงินที่ต้องการถอน</label>
+<div class="relative w-full group">
+<div class="absolute left-6 top-1/2 -translate-y-1/2 text-3xl font-bold text-slate-200 group-focus-within:text-primary transition-colors">฿</div>
+<input class="w-full bg-slate-50 border-0 border-b-2 border-slate-100 focus:ring-0 focus:border-primary px-16 py-6 text-4xl font-extrabold text-slate-900 rounded-xl transition-all placeholder:text-slate-200" id="withdraw-amount" placeholder="0.00" type="number"/>
+</div>
+<p class="mt-4 text-[rgb(194,194,194)] text-sm font-medium">ถอนขั้นต่ำ 100 บาท</p>
+</div>
+</section>
+<!-- Quick Select Amounts -->
+<section class="flex flex-wrap justify-center gap-2 mb-8">
+<button class="px-4 py-2 rounded-full border border-slate-100 text-sm font-bold text-slate-600 bg-white hover:border-primary hover:text-primary transition-colors">1,000</button>
+<button class="px-4 py-2 rounded-full border border-slate-100 text-sm font-bold text-slate-600 bg-white hover:border-primary hover:text-primary transition-colors">5,000</button>
+<button class="px-4 py-2 rounded-full border border-slate-100 text-sm font-bold text-slate-600 bg-white hover:border-primary hover:text-primary transition-colors">10,000</button>
+<button class="px-4 py-2 rounded-full border border-primary/20 text-sm font-bold text-primary bg-primary/5 transition-colors">ทั้งหมด</button>
+</section>
+</main>
+<!-- Fixed Footer Action -->
+<div class="fixed bottom-0 left-0 right-0 p-6 bg-white">
+<div class="max-w-md mx-auto">
+<button class="w-full emerald-gradient text-white font-bold py-5 rounded-xl text-xl transition-all active:scale-[0.97] flex items-center justify-center gap-3">
+<span class="material-symbols-outlined">payments</span>
+            ยืนยันการถอนเงิน
+        </button>
+<div class="mt-4 flex items-center justify-center gap-1.5 opacity-50">
+<span class="material-symbols-outlined text-[14px]">lock</span>
+<span class="text-[10px] font-bold uppercase tracking-widest text-slate-900">Secure SSL 256-bit Encryption</span>
+</div>
+</div>
+</div>
+</body></html>
